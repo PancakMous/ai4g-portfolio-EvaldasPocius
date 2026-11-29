@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 3183,
-    "positive_count": 1830,
+    "total_posts": 3196,
+    "positive_count": 1834,
     "neutral_count": 0,
-    "negative_count": 1353,
+    "negative_count": 1362,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-11-29T16:46:12.099000+00:00",
-    "net_sentiment": 15.0
+    "latest_post": "2026-11-29T23:27:21.234000+00:00",
+    "net_sentiment": 14.8
   },
   "timeline": [
     {
@@ -10180,6 +10180,15 @@
       "net_sentiment": 100.0
     },
     {
+      "time_bucket": "2026-11-26 11:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.999,
+      "net_sentiment": 100.0
+    },
+    {
       "time_bucket": "2026-11-26 12:00",
       "total_count": 1,
       "positive_count": 1,
@@ -10190,21 +10199,21 @@
     },
     {
       "time_bucket": "2026-11-26 13:00",
-      "total_count": 1,
-      "positive_count": 1,
+      "total_count": 2,
+      "positive_count": 2,
       "neutral_count": 0,
       "negative_count": 0,
-      "avg_confidence": 0.937,
+      "avg_confidence": 0.9670000000000001,
       "net_sentiment": 100.0
     },
     {
       "time_bucket": "2026-11-26 14:00",
-      "total_count": 3,
-      "positive_count": 0,
+      "total_count": 4,
+      "positive_count": 1,
       "neutral_count": 0,
       "negative_count": 3,
-      "avg_confidence": 0.989,
-      "net_sentiment": -100.0
+      "avg_confidence": 0.99025,
+      "net_sentiment": -50.0
     },
     {
       "time_bucket": "2026-11-26 16:00",
@@ -10664,9 +10673,166 @@
       "negative_count": 1,
       "avg_confidence": 0.9339999999999999,
       "net_sentiment": 0.0
+    },
+    {
+      "time_bucket": "2026-11-29 18:00",
+      "total_count": 5,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 4,
+      "avg_confidence": 0.9676,
+      "net_sentiment": -60.0
+    },
+    {
+      "time_bucket": "2026-11-29 20:00",
+      "total_count": 3,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 3,
+      "avg_confidence": 0.9883333333333333,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-11-29 23:00",
+      "total_count": 2,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 2,
+      "avg_confidence": 0.9855,
+      "net_sentiment": -100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_46c3ea8cc4e7",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T23:27:21.234000+00:00",
+      "fetched_at": "2026-11-29T23:56:17.778230+00:00",
+      "text": "Storing voorbij: defecte trein Schiphol - Utrecht #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117702317914809193",
+      "primary_sentiment": "negative",
+      "primary_score": 0.99,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_2bac80944cf4",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T23:27:11.462000+00:00",
+      "fetched_at": "2026-11-29T23:56:18.118064+00:00",
+      "text": "Storing voorbij: defecte trein Utrecht - 's-Hertogenbosch #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117702317274470402",
+      "primary_sentiment": "negative",
+      "primary_score": 0.981,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_0d623eaf4c88",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T20:15:12.111000+00:00",
+      "fetched_at": "2026-11-29T23:56:18.377395+00:00",
+      "text": "STORING: defecte trein Schiphol - Utrecht #storing #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117701562342326949",
+      "primary_sentiment": "negative",
+      "primary_score": 0.992,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_35755c22c1a5",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T20:04:36+00:00",
+      "fetched_at": "2026-11-29T23:56:18.989829+00:00",
+      "text": "storing the vegtables... #storing #tub #incorrect",
+      "url": "https://mastodon.social/@atomjack604/117701520686487291",
+      "primary_sentiment": "negative",
+      "primary_score": 0.999,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "en"
+    },
+    {
+      "id": "masto_ed2005523e22",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T20:04:12.136000+00:00",
+      "fetched_at": "2026-11-29T23:56:18.579257+00:00",
+      "text": "STORING: defecte trein Utrecht - 's-Hertogenbosch #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117701519090219432",
+      "primary_sentiment": "negative",
+      "primary_score": 0.974,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_c3b036e90860",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T18:54:12.782000+00:00",
+      "fetched_at": "2026-11-29T23:56:18.638780+00:00",
+      "text": "Storing voorbij: defecte trein Eindhoven - Sittard #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117701243881331214",
+      "primary_sentiment": "negative",
+      "primary_score": 0.991,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_8e96cca9fdb9",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T18:29:42+00:00",
+      "fetched_at": "2026-11-29T23:56:18.728876+00:00",
+      "text": "Bauarbeiten in Weesp verzögern sich – weniger Züge am Montag #Bahnunfall #Bahnverkehr #Bauarbeiten #Baumaschine #NS #Niederlande #ProRail #Reiseverkehr #Weesp #Zugausfall",
+      "url": "https://mastodon.social/@Bahnblogstelle/117701147554865469",
+      "primary_sentiment": "positive",
+      "primary_score": 0.869,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "de"
+    },
+    {
+      "id": "masto_42a96f6da5d6",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T18:09:13.519000+00:00",
+      "fetched_at": "2026-11-29T23:56:18.787337+00:00",
+      "text": "Storing voorbij: defecte trein Haarlem - Leiden #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117701066982504434",
+      "primary_sentiment": "negative",
+      "primary_score": 0.995,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_963fded5bef9",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T18:05:24.473000+00:00",
+      "fetched_at": "2026-11-29T23:56:18.831286+00:00",
+      "text": "STORING: defecte trein Haarlem - Leiden #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117701051971715229",
+      "primary_sentiment": "negative",
+      "primary_score": 0.99,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_6dfbb1e0034a",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T18:05:12.947000+00:00",
+      "fetched_at": "2026-11-29T23:56:18.872351+00:00",
+      "text": "STORING: defecte trein Eindhoven - Sittard #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117701051216354835",
+      "primary_sentiment": "negative",
+      "primary_score": 0.993,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_d7eae7216283",
       "source": "mastodon:mastodon.nl",
@@ -12696,6 +12862,19 @@
       "language": "nl"
     },
     {
+      "id": "masto_509c6574e30f",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-26T14:04:12+00:00",
+      "fetched_at": "2026-11-29T23:56:19.130578+00:00",
+      "text": "PESA. Pierwszy 4-członowy Elf 3 dla Kujaw i Pomorza na testach #52WE #Bydgoszcz #Elf3 #Intercity #Kolej #KolejeMazowieckie #Pesa #PesaBydgoszcz #PKP #PL #Poland #Polish #Polska #Polski #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy #UMWKP #UrządMarszałkowskiWojewództwaKujawskoPomorskiego",
+      "url": "https://pubeurope.com/@pl/117683116573858083",
+      "primary_sentiment": "positive",
+      "primary_score": 0.994,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "pl"
+    },
+    {
       "id": "masto_a774ebcc0559",
       "source": "mastodon:mastodon.nl",
       "created_at": "2026-11-26T13:57:13.965000+00:00",
@@ -12709,6 +12888,19 @@
       "language": "nl"
     },
     {
+      "id": "masto_7fd012618d91",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-26T13:39:08+00:00",
+      "fetched_at": "2026-11-29T23:56:19.269247+00:00",
+      "text": "PKP PLK wybrały wykonawcę polskiego odcinka trasy Szczecin – Berlin #Intercity #Kolej #KolejeMazowieckie #Linia408 #Linia409 #PKP #PKPPLK #PL #PociągSzczecinBerlin #PociągiSzczecinBerlin #Poland #Polish #Polska #Polski #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy #Szczecin #SzczecinGumieńce #Trakcja #TrakcjaSA",
+      "url": "https://pubeurope.com/@pl/117683018009493157",
+      "primary_sentiment": "positive",
+      "primary_score": 0.997,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "pl"
+    },
+    {
       "id": "masto_382eedd1ff6c",
       "source": "mastodon:mastodon.nl",
       "created_at": "2026-11-26T12:22:14.580000+00:00",
@@ -12719,6 +12911,19 @@
       "primary_score": 0.968,
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_54ba5a63555b",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-26T11:28:16+00:00",
+      "fetched_at": "2026-11-29T23:56:18.947701+00:00",
+      "text": "Staten willen onderzoek naar stopzetten ov-concessie: ‘Tot op de bodem uitzoeken’ #112 #Business #Commercial #Dutch #Keolis #NBHOUMEOPDEHOOGTE #Nederland #Nederlanden #Nederlands #Netherlands #NL #OPENBAARVERVOER #PROVINCIEUTRECHT #Zakelijk",
+      "url": "https://pubeurope.com/@nl/117682503424363614",
+      "primary_sentiment": "positive",
+      "primary_score": 0.999,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
       "language": "nl"
     },
     {
@@ -13747,176 +13952,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_15b42f9bd9e7",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-25T01:06:11.540000+00:00",
-      "fetched_at": "2026-11-25T02:59:44.635252+00:00",
-      "text": "STORING: seinstoring Amsterdam - Utrecht #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117674395011496125",
-      "primary_sentiment": "positive",
-      "primary_score": 0.997,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_5310c52e24a9",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-25T00:44:11.429000+00:00",
-      "fetched_at": "2026-11-25T02:59:44.748522+00:00",
-      "text": "Storing voorbij: defect spoor Utrecht - Leiden #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117674308496659226",
-      "primary_sentiment": "negative",
-      "primary_score": 0.988,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.85,
-      "language": "nl"
-    },
-    {
-      "id": "masto_f0ce53e27e27",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-25T00:28:40.308000+00:00",
-      "fetched_at": "2026-11-25T02:59:44.850504+00:00",
-      "text": "Storing voorbij: defect spoor Amersfoort - Zwolle #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117674247474756986",
-      "primary_sentiment": "negative",
-      "primary_score": 0.981,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.85,
-      "language": "nl"
-    },
-    {
-      "id": "masto_45364cee9ebd",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T23:36:06+00:00",
-      "fetched_at": "2026-11-28T01:52:05.567759+00:00",
-      "text": "Zwartrijder slaat NS-conducteur bewusteloos met volle wijnfles #Business #Commercial #Dutch #MISHANDELING #Nederland #Nederlanden #Nederlands #Netherlands #NL #NS #trein #Zakelijk",
-      "url": "https://pubeurope.com/@nl/117674040801727780",
-      "primary_sentiment": "positive",
-      "primary_score": 0.996,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_7f707ebf5a1d",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T23:22:03+00:00",
-      "fetched_at": "2026-11-28T01:52:05.966264+00:00",
-      "text": "Vanaf 2035 verdwijnen dieseltreinen uit Groningen en Friesland #BIJBLIJVEN #Business #Commercial #Dutch #Nederland #Nederlanden #Nederlands #Netherlands #NL #TR_POLITIEKSAMENLEVING #trein #Zakelijk",
-      "url": "https://pubeurope.com/@nl/117673985524756856",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_1d21e1e6c652",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T23:19:12.219000+00:00",
-      "fetched_at": "2026-11-25T02:59:44.911205+00:00",
-      "text": "Storing voorbij: seinstoring Amsterdam - Gouda #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117673974314816171",
-      "primary_sentiment": "positive",
-      "primary_score": 0.833,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_65e1d53eace3",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T23:08:08+00:00",
-      "fetched_at": "2026-11-28T01:52:05.694724+00:00",
-      "text": "Treinkaartjes voorlopig niet duurder: prijs blijft tot zeker eind mei gelijk #Business #Commercial #Dutch #Nederland #Nederlanden #Nederlands #Netherlands #NL #NS #PRIJS #treinticket #Zakelijk",
-      "url": "https://pubeurope.com/@nl/117673930819348625",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_2fbedad55d72",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T22:02:08.468000+00:00",
-      "fetched_at": "2026-11-25T02:59:45.072073+00:00",
-      "text": "#NS vindt dat de prijs van treinkaartjes omhoog moet. Maar wel kaartautomaten verwijderen op stations waar er meerdere staan, zodat er nog maar enkele over zijn en je een uur in de rij mag gaan staan achter een meute toeristen die niet weet hoe het werkt en nergens meer hulp kan vragen omdat het loket of servicepunt gesloten is. Bedankt #NS dat ik weer eens mijn trein mis als ik een simpele upgrade naar de eerste klas op mijn kaart wil zetten, wat nog steeds niet online of bij de conducteur mogelijk is... #NS staat voor No Service! Treinkaartjes voorlopig niet duurder: prijs blijft tot zeker eind mei gelijk -",
-      "url": "https://mastodon.nl/@rolandweyers/117673671292706365",
-      "primary_sentiment": "positive",
-      "primary_score": 0.998,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_92f3acd70667",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T21:54:12+00:00",
-      "fetched_at": "2026-11-25T02:59:46.671762+00:00",
-      "text": "Medewerker stamdata crediteuren en volmachten Bekijk hier de vacature: #vacature #hilversum #prorail",
-      "url": "https://vacatureforum.nl/@hilversum/117673640073746510",
-      "primary_sentiment": "positive",
-      "primary_score": 0.986,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_dfa3be7f0903",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T21:49:19+00:00",
-      "fetched_at": "2026-11-25T02:59:46.714398+00:00",
-      "text": "Technisch projectleider energievoorziening Bekijk hier de vacature: #vacature #hilversum #prorail",
-      "url": "https://vacatureforum.nl/@hilversum/117673620900598852",
-      "primary_sentiment": "positive",
-      "primary_score": 0.937,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_001b164772a5",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T21:43:21+00:00",
-      "fetched_at": "2026-11-25T02:59:46.768244+00:00",
-      "text": "Afstudeerstage Life Cycle Cost-analyse treinbeveiligingssystemen Bekijk hier de vacature: #vacature #hilversum #prorail",
-      "url": "https://vacatureforum.nl/@hilversum/117673597465087330",
-      "primary_sentiment": "positive",
-      "primary_score": 0.971,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_3c379c210167",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T21:36:46+00:00",
-      "fetched_at": "2026-11-25T02:59:46.811342+00:00",
-      "text": "Systeemspecialist civiele kunstwerken HSL Bekijk hier de vacature: #vacature #hilversum #prorail",
-      "url": "https://vacatureforum.nl/@hilversum/117673571579265966",
-      "primary_sentiment": "positive",
-      "primary_score": 0.972,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_11643343df9f",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T21:31:10+00:00",
-      "fetched_at": "2026-11-25T02:59:46.861081+00:00",
-      "text": "Afstudeerstage Elektrotechniek – Verbeteren van overweginstallaties Bekijk hier de vacature: #vacature #hilversum #prorail",
-      "url": "https://vacatureforum.nl/@hilversum/117673549530884991",
-      "primary_sentiment": "positive",
-      "primary_score": 0.98,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-11-29T17:37:59.525468+00:00"
+  "updated_at": "2026-11-29T23:56:19.370396+00:00"
 }
