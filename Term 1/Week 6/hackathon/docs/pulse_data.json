@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 3163,
-    "positive_count": 1819,
+    "total_posts": 3170,
+    "positive_count": 1825,
     "neutral_count": 0,
-    "negative_count": 1344,
+    "negative_count": 1345,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-11-29T00:13:12.058000+00:00",
-    "net_sentiment": 15.0
+    "latest_post": "2026-11-29T07:59:11.424000+00:00",
+    "net_sentiment": 15.1
   },
   "timeline": [
     {
@@ -10099,6 +10099,15 @@
       "net_sentiment": 100.0
     },
     {
+      "time_bucket": "2026-11-25 21:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.999,
+      "net_sentiment": 100.0
+    },
+    {
       "time_bucket": "2026-11-25 23:00",
       "total_count": 1,
       "positive_count": 1,
@@ -10574,9 +10583,123 @@
       "negative_count": 3,
       "avg_confidence": 0.9293333333333332,
       "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-11-29 03:00",
+      "total_count": 1,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.83,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-11-29 04:00",
+      "total_count": 2,
+      "positive_count": 2,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.994,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-11-29 05:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.98,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-11-29 07:00",
+      "total_count": 2,
+      "positive_count": 2,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.9804999999999999,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_d8e87069a057",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T07:59:11.424000+00:00",
+      "fetched_at": "2026-11-29T08:33:47.244455+00:00",
+      "text": "Storing voorbij: wisselstoring Arnhem - Nijmegen #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117698668227043584",
+      "primary_sentiment": "positive",
+      "primary_score": 0.974,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_809ce2d7fc98",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T07:48:11.860000+00:00",
+      "fetched_at": "2026-11-29T08:33:47.286352+00:00",
+      "text": "STORING: wisselstoring Arnhem - Nijmegen #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117698625002327281",
+      "primary_sentiment": "positive",
+      "primary_score": 0.987,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_94478cd27e15",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T05:30:12.098000+00:00",
+      "fetched_at": "2026-11-29T08:33:47.531182+00:00",
+      "text": "STORING: seinstoring Zutphen - Hengelo #storing #arriva #blauwnet",
+      "url": "https://mastodon.nl/@rijdendetreinen/117698082379842951",
+      "primary_sentiment": "positive",
+      "primary_score": 0.98,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_ed70f5c91950",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T04:52:59+00:00",
+      "fetched_at": "2026-11-29T08:33:47.434755+00:00",
+      "text": "Nach Unfall: ProRail setzt zahlreiche Rolltreppen außer Betrieb #Amsterdam #Bahnhof #Barendrecht #BijlmerArenA #Hengelo #Niederlande #ProRail #Rolltreppe #Unfall #Utrecht #Zaandam",
+      "url": "https://mastodon.social/@Bahnblogstelle/117697936086389572",
+      "primary_sentiment": "positive",
+      "primary_score": 0.993,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "de"
+    },
+    {
+      "id": "masto_936d13151c0e",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T04:21:39+00:00",
+      "fetched_at": "2026-11-29T08:33:47.494051+00:00",
+      "text": "Lastwagen verunglückt an Bahnübergang in Kropswolde #Arriva #Bahnübergang #Groningen #Kropswolde #Lastwagen #ProRail #Streckensperrung #Zugunfall #Zugverkehr #Zuidbroek",
+      "url": "https://mastodon.social/@Bahnblogstelle/117697812861751716",
+      "primary_sentiment": "positive",
+      "primary_score": 0.995,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "de"
+    },
+    {
+      "id": "masto_6c6dcd2d00b8",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T03:26:12.087000+00:00",
+      "fetched_at": "2026-11-29T08:33:47.323728+00:00",
+      "text": "Storing voorbij: aanrijding Lelystad - Zwolle #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117697594791510191",
+      "primary_sentiment": "negative",
+      "primary_score": 0.83,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_3d9bad4b2daa",
       "source": "mastodon:mastodon.nl",
@@ -12606,6 +12729,19 @@
       "language": "nl"
     },
     {
+      "id": "masto_05bd5ce5c305",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-25T21:11:05+00:00",
+      "fetched_at": "2026-11-29T08:33:47.375031+00:00",
+      "text": "Nieuwe NS-spoorkaart – met lijnnummers – is er #Business #Commercial #Dutch #lijnnummers #Nederland #Nederlanden #Nederlands #Netherlands #NL #NS #Reisinformatie #Spoorkaart #Zakelijk",
+      "url": "https://pubeurope.com/@nl/117679132869927319",
+      "primary_sentiment": "positive",
+      "primary_score": 0.999,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
       "id": "masto_87c4fe561e02",
       "source": "mastodon:mastodon.nl",
       "created_at": "2026-11-25T19:31:12.236000+00:00",
@@ -13735,98 +13871,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_9eb08bb81f9b",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T19:01:12.152000+00:00",
-      "fetched_at": "2026-11-25T02:59:46.481843+00:00",
-      "text": "Storing voorbij: gestrande trein Rotterdam - Dordrecht #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117672959813159730",
-      "primary_sentiment": "negative",
-      "primary_score": 0.948,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_27c90de9b303",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T18:28:11.930000+00:00",
-      "fetched_at": "2026-11-24T18:48:10.776842+00:00",
-      "text": "STORING: gestrande trein Rotterdam - Dordrecht #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117672830037343958",
-      "primary_sentiment": "negative",
-      "primary_score": 0.966,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_47185b5e2d54",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T17:52:45+00:00",
-      "fetched_at": "2026-11-24T18:48:12.922612+00:00",
-      "text": "📰 Dory en Helga stonden op roltrap Bijlmer ArenA die op hol sloeg: 'Vergeet geluid nooit meer' 🕖 18:50 | RTL Nieuws 🔸 #Amsterdam #Station",
-      "url": "https://mastodon.social/@NieuwsJunkies/117672690700395393",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_b9f001e5422d",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T17:46:29.693000+00:00",
-      "fetched_at": "2026-11-24T18:48:12.450833+00:00",
-      "text": "Van [USER] deze tip voor wie van treinen en/of treinreizen houdt. #treinen #treinreis #railways",
-      "url": "https://mastodon.nl/@JakeNL/117672666050609536",
-      "primary_sentiment": "positive",
-      "primary_score": 0.946,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_e91fb313a2cf",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T16:47:40+00:00",
-      "fetched_at": "2026-11-25T12:39:33.376085+00:00",
-      "text": "A trippy tram stop for #TrainTrackTuesday #Bahnsteig #platform #station #trainStation #tramStation #metroStation #trainTracks #tramTracks #metroTracks #trainTrack #tramTrack #metroTrack #railwayTrack #Gleis #Gleise #Schiene #Schienen #BrusselNoordstation #BruxellesNord #BruxellesGareDuNord #BrusselseMetro #MétroBruxelles #MetroBrüssel #PremetroBrüssel #PrémétroDeBruxelles #BrusselsePremetro #PrémétroBruxelles",
-      "url": "https://pixelfed.social/p/meoralis/1030884680238133381",
-      "primary_sentiment": "positive",
-      "primary_score": 0.998,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_29dd5d51ca7e",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T15:13:11.448000+00:00",
-      "fetched_at": "2026-11-24T18:48:10.836738+00:00",
-      "text": "STORING: defect spoor Amersfoort - Zwolle #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117672063234539876",
-      "primary_sentiment": "negative",
-      "primary_score": 0.993,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.85,
-      "language": "nl"
-    },
-    {
-      "id": "masto_471e3ea171bf",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T14:06:11.666000+00:00",
-      "fetched_at": "2026-11-24T18:48:12.507783+00:00",
-      "text": "STORING: seinstoring Dordrecht - Geldermalsen #storing #qbuzz",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671799794173502",
-      "primary_sentiment": "positive",
-      "primary_score": 0.989,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-11-29T00:24:16.258889+00:00"
+  "updated_at": "2026-11-29T08:33:47.633386+00:00"
 }
