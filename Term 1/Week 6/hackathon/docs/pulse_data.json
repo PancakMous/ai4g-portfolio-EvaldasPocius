@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 3153,
-    "positive_count": 1817,
+    "total_posts": 3163,
+    "positive_count": 1819,
     "neutral_count": 0,
-    "negative_count": 1336,
+    "negative_count": 1344,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-11-28T18:28:14.944000+00:00",
-    "net_sentiment": 15.3
+    "latest_post": "2026-11-29T00:13:12.058000+00:00",
+    "net_sentiment": 15.0
   },
   "timeline": [
     {
@@ -10046,12 +10046,12 @@
     },
     {
       "time_bucket": "2026-11-25 14:00",
-      "total_count": 5,
-      "positive_count": 2,
+      "total_count": 6,
+      "positive_count": 3,
       "neutral_count": 0,
       "negative_count": 3,
-      "avg_confidence": 0.8864000000000001,
-      "net_sentiment": -20.0
+      "avg_confidence": 0.9049999999999999,
+      "net_sentiment": 0.0
     },
     {
       "time_bucket": "2026-11-25 15:00",
@@ -10538,9 +10538,162 @@
       "negative_count": 1,
       "avg_confidence": 0.975,
       "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-11-28 19:00",
+      "total_count": 1,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.982,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-11-28 20:00",
+      "total_count": 3,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 2,
+      "avg_confidence": 0.957,
+      "net_sentiment": -33.3
+    },
+    {
+      "time_bucket": "2026-11-28 21:00",
+      "total_count": 2,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 2,
+      "avg_confidence": 0.9904999999999999,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-11-29 00:00",
+      "total_count": 3,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 3,
+      "avg_confidence": 0.9293333333333332,
+      "net_sentiment": -100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_3d9bad4b2daa",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T00:13:12.058000+00:00",
+      "fetched_at": "2026-11-29T00:24:15.759557+00:00",
+      "text": "STORING: aanrijding Lelystad - Zwolle #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117696835882435819",
+      "primary_sentiment": "negative",
+      "primary_score": 0.979,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_3a5ce4502b73",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T00:06:11.597000+00:00",
+      "fetched_at": "2026-11-29T00:24:15.801474+00:00",
+      "text": "Storing voorbij: aanrijding Lelystad - Zwolle #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117696808326475000",
+      "primary_sentiment": "negative",
+      "primary_score": 0.83,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_352c4cac7ee0",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-29T00:02:11.900000+00:00",
+      "fetched_at": "2026-11-29T00:24:15.843304+00:00",
+      "text": "STORING: aanrijding Lelystad - Zwolle #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117696792618008037",
+      "primary_sentiment": "negative",
+      "primary_score": 0.979,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_ae710f6b941f",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-28T21:28:20.863000+00:00",
+      "fetched_at": "2026-11-29T00:24:15.883955+00:00",
+      "text": "Storing voorbij: defecte trein Arnhem - Nijmegen #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117696187653220237",
+      "primary_sentiment": "negative",
+      "primary_score": 0.994,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_21a18d093535",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-28T21:28:12.030000+00:00",
+      "fetched_at": "2026-11-29T00:24:15.918901+00:00",
+      "text": "Storing voorbij: defecte trein Nijmegen - 's-Hertogenbosch #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117696187074298455",
+      "primary_sentiment": "negative",
+      "primary_score": 0.987,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_726f834e9e21",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-28T20:51:12.561000+00:00",
+      "fetched_at": "2026-11-29T00:24:15.952951+00:00",
+      "text": "STORING: defecte trein Arnhem - Nijmegen #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117696041619210501",
+      "primary_sentiment": "negative",
+      "primary_score": 0.991,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_bdb67360b255",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-28T20:40:12.093000+00:00",
+      "fetched_at": "2026-11-29T00:24:15.990768+00:00",
+      "text": "STORING: defecte trein Nijmegen - 's-Hertogenbosch #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117695998334820963",
+      "primary_sentiment": "negative",
+      "primary_score": 0.985,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_7186e78872c5",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-28T20:21:26.540000+00:00",
+      "fetched_at": "2026-11-29T00:24:16.030211+00:00",
+      "text": "Storing voorbij: seinstoring Amersfoort - Deventer #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117695924570490556",
+      "primary_sentiment": "positive",
+      "primary_score": 0.895,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_746590c0c6cc",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-28T19:00:11.872000+00:00",
+      "fetched_at": "2026-11-29T00:24:16.069445+00:00",
+      "text": "Storing voorbij: gestrande trein 's-Hertogenbosch - Tilburg #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117695605104308102",
+      "primary_sentiment": "negative",
+      "primary_score": 0.982,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_ba686cb673ff",
       "source": "mastodon:mastodon.nl",
@@ -12856,6 +13009,19 @@
       "language": "nl"
     },
     {
+      "id": "masto_2b09796ad79c",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-11-25T14:10:04+00:00",
+      "fetched_at": "2026-11-29T00:24:16.155156+00:00",
+      "text": "Conducteur die werd geslagen met wijnfles heeft hersenschudding – RTV Utrecht #BreakingNews #BreakingNews #Dutch #FeaturedNews #FeaturedNews #Headlines #Hoofdpunten #LatestNews #LatestNews #MISDAAD #NBHOUMEOPDEHOOGTE #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #NS #TopStories #TopStories #UTRECHT #Voorpaginanieuws",
+      "url": "https://pubeurope.com/@nl/117677477352928732",
+      "primary_sentiment": "positive",
+      "primary_score": 0.998,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
       "id": "masto_856675a62185",
       "source": "mastodon:mastodon.nl",
       "created_at": "2026-11-25T14:03:11.682000+00:00",
@@ -13660,137 +13826,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_d59cbde639f5",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T13:56:11.926000+00:00",
-      "fetched_at": "2026-11-24T18:48:12.572046+00:00",
-      "text": "STORING: defecte trein Groningen Europapark - Leeuwarden; Groningen - Bad Nieuweschans #storing #arriva",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671760489594437",
-      "primary_sentiment": "negative",
-      "primary_score": 0.996,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_3f1cfcf44eed",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T12:56:11.413000+00:00",
-      "fetched_at": "2026-11-24T18:48:10.895732+00:00",
-      "text": "Storing voorbij: seinstoring Amsterdam - Utrecht; Amsterdam - Gouda #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671524526271855",
-      "primary_sentiment": "positive",
-      "primary_score": 0.868,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_be4622f036ea",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T12:51:11.397000+00:00",
-      "fetched_at": "2026-11-24T18:48:10.950770+00:00",
-      "text": "Storing voorbij: seinstoring Amsterdam - Gouda #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671504864425723",
-      "primary_sentiment": "positive",
-      "primary_score": 0.833,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_d44a778a1025",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T12:49:11.242000+00:00",
-      "fetched_at": "2026-11-24T18:48:11.006333+00:00",
-      "text": "STORING: defecte trein Schiphol - Utrecht - Nijmegen #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671496990090522",
-      "primary_sentiment": "negative",
-      "primary_score": 0.993,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_24252b68f522",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T12:48:11.415000+00:00",
-      "fetched_at": "2026-11-24T18:48:11.059128+00:00",
-      "text": "Storing voorbij: defecte trein Breda - Roosendaal #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671493069137317",
-      "primary_sentiment": "negative",
-      "primary_score": 0.995,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_c09a41038874",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T12:45:10+00:00",
-      "fetched_at": "2026-11-27T07:57:08.880908+00:00",
-      "text": "La « copie » chinoise du Land Rover Defender de BYD interdite à la vente en Europe ! #[USER] #2026 #BE #BEFr #Belgique #Belgium #BorneDeChargement #brussels #Business #chargement #DidierLebrun #Économie #Economy #electricité #electrisch #elektriciteit #ElektrischeWagen #energie #fastned #illustraties #illustrations #laden #oplaadpunt #oplaadstation #station #voiture #Voitureélectrique #wagen",
-      "url": "https://pubeurope.com/@be_fr/117671481235712920",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "fr"
-    },
-    {
-      "id": "masto_89d2062f7669",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T12:20:11.651000+00:00",
-      "fetched_at": "2026-11-24T18:48:11.112009+00:00",
-      "text": "STORING: defecte trein Breda - Roosendaal #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671382984212496",
-      "primary_sentiment": "negative",
-      "primary_score": 0.989,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_6a4aa611c9cd",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T12:06:36+00:00",
-      "fetched_at": "2026-11-24T18:48:12.657624+00:00",
-      "text": "📰 Ruim 100 onterechte verkeersboetes in Zaanstad door technische storing 🕐 13:02 | NOS Nieuws 🔸 #Storing #Brug #Boetes #Automobilist #Technologie",
-      "url": "https://mastodon.social/@NieuwsJunkies/117671329589987192",
-      "primary_sentiment": "positive",
-      "primary_score": 0.995,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_13eb434596d3",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T12:05:11.858000+00:00",
-      "fetched_at": "2026-11-24T18:48:11.170875+00:00",
-      "text": "STORING: seinstoring Amsterdam - Utrecht #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671324015330540",
-      "primary_sentiment": "positive",
-      "primary_score": 0.997,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_7ca4c78ad79e",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-24T11:58:11.730000+00:00",
-      "fetched_at": "2026-11-24T18:48:11.230001+00:00",
-      "text": "STORING: seinstoring Schiphol - Utrecht #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117671296481702910",
-      "primary_sentiment": "positive",
-      "primary_score": 0.997,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-11-28T18:48:01.119076+00:00"
+  "updated_at": "2026-11-29T00:24:16.258889+00:00"
 }
