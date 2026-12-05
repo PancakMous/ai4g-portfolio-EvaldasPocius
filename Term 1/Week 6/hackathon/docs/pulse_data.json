@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 3469,
-    "positive_count": 1975,
+    "total_posts": 3482,
+    "positive_count": 1982,
     "neutral_count": 0,
-    "negative_count": 1494,
+    "negative_count": 1500,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-05T03:36:12.186000+00:00",
-    "net_sentiment": 13.9
+    "latest_post": "2026-12-05T16:58:12.751000+00:00",
+    "net_sentiment": 13.8
   },
   "timeline": [
     {
@@ -10937,12 +10937,12 @@
     },
     {
       "time_bucket": "2026-12-01 13:00",
-      "total_count": 1,
-      "positive_count": 0,
+      "total_count": 2,
+      "positive_count": 1,
       "neutral_count": 0,
       "negative_count": 1,
-      "avg_confidence": 0.99,
-      "net_sentiment": -100.0
+      "avg_confidence": 0.993,
+      "net_sentiment": 0.0
     },
     {
       "time_bucket": "2026-12-01 16:00",
@@ -11465,9 +11465,210 @@
       "negative_count": 1,
       "avg_confidence": 0.95,
       "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-05 07:00",
+      "total_count": 1,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.944,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-05 08:00",
+      "total_count": 2,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.992,
+      "net_sentiment": 0.0
+    },
+    {
+      "time_bucket": "2026-12-05 10:00",
+      "total_count": 2,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 2,
+      "avg_confidence": 0.991,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-05 11:00",
+      "total_count": 4,
+      "positive_count": 3,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.9545,
+      "net_sentiment": 50.0
+    },
+    {
+      "time_bucket": "2026-12-05 16:00",
+      "total_count": 3,
+      "positive_count": 2,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.9056666666666667,
+      "net_sentiment": 33.3
     }
   ],
   "posts": [
+    {
+      "id": "masto_403c92f28eb7",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T16:58:12.751000+00:00",
+      "fetched_at": "2026-12-05T16:59:57.757220+00:00",
+      "text": "STORING: gestrande trein Schiphol - Rotterdam #storing #ns #nsinternational #thalys #eurostar",
+      "url": "https://mastodon.nl/@rijdendetreinen/117734761611120478",
+      "primary_sentiment": "negative",
+      "primary_score": 0.878,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_76785596f85b",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T16:55:11.391000+00:00",
+      "fetched_at": "2026-12-05T16:59:57.799375+00:00",
+      "text": "STORING: spoorproblemen in het buitenland Schiphol - Rotterdam #storing #ns #nsinternational #thalys #eurostar",
+      "url": "https://mastodon.nl/@rijdendetreinen/117734749725574778",
+      "primary_sentiment": "positive",
+      "primary_score": 0.955,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_0e7b4398c76e",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T16:28:12.095000+00:00",
+      "fetched_at": "2026-12-05T16:59:57.842782+00:00",
+      "text": "STORING: spoorproblemen in het buitenland Lelystad Centrum - Rotterdam - Brussel; Amsterdam - Brussel - Paris #storing #ns #nsinternational #nmbs",
+      "url": "https://mastodon.nl/@rijdendetreinen/117734643603349619",
+      "primary_sentiment": "positive",
+      "primary_score": 0.884,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_b9cb40dfe0e0",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T11:44:18+00:00",
+      "fetched_at": "2026-12-05T16:59:58.087764+00:00",
+      "text": "𝗡𝗦 𝗻𝗶𝗲𝘁 𝘃𝗮𝗻 𝗽𝗹𝗮𝗻 𝗿𝗲𝗶𝘇𝗶𝗴𝗲𝗿𝘀 𝘁𝗲 𝗰𝗼𝗺𝗽𝗲𝗻𝘀𝗲𝗿𝗲𝗻 𝘃𝗼𝗼𝗿 𝘃𝗶𝗲𝘇𝗲 𝘁𝗿𝗲𝗶𝗻𝗲𝗻 De Nederlandse Spoorwegen (NS) zijn niet van plan reizigers te compenseren voor de viezigheid in treinen. Door de aanhoudende staking van schoonmakers zijn stations, treinstellen en toiletten van de NS al wekenlang vervuild. Veel reizigers hebben daar last van. #NS #reizigers #compensatie",
+      "url": "https://mastodon.social/@rtlnieuws/117733527308657839",
+      "primary_sentiment": "positive",
+      "primary_score": 0.878,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
+      "id": "masto_dbc4edb53596",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T11:43:23+00:00",
+      "fetched_at": "2026-12-05T16:59:58.133782+00:00",
+      "text": "📰 NS niet van plan reizigers te compenseren voor vieze treinen 🕧 12:41 | RTL Nieuws 🔸 #Vervuiling #Spoorwegen #Staking #NS #Trein",
+      "url": "https://mastodon.social/@NieuwsJunkies/117733523712079099",
+      "primary_sentiment": "positive",
+      "primary_score": 0.996,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
+      "id": "masto_65d5e2c17d6f",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T11:41:11.789000+00:00",
+      "fetched_at": "2026-12-05T16:59:58.170232+00:00",
+      "text": "STORING: aanrijding Arnhem - Tiel #storing #ns #arriva",
+      "url": "https://mastodon.nl/@rijdendetreinen/117733515053307606",
+      "primary_sentiment": "positive",
+      "primary_score": 0.959,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_6cc6d0c7a48b",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T11:30:12.301000+00:00",
+      "fetched_at": "2026-12-05T16:59:58.206485+00:00",
+      "text": "STORING: gestrande trein Arnhem - Nijmegen #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117733471833119806",
+      "primary_sentiment": "negative",
+      "primary_score": 0.985,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_d65069afd463",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T10:17:11.759000+00:00",
+      "fetched_at": "2026-12-05T16:59:58.243474+00:00",
+      "text": "Storing voorbij: defecte trein Schiphol - Utrecht #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117733184750048492",
+      "primary_sentiment": "negative",
+      "primary_score": 0.99,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_d3a49d47eabb",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T10:12:11.558000+00:00",
+      "fetched_at": "2026-12-05T16:59:58.279209+00:00",
+      "text": "STORING: defecte trein Schiphol - Utrecht #storing #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117733165076032030",
+      "primary_sentiment": "negative",
+      "primary_score": 0.992,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_a8eb2d099824",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T08:44:12.133000+00:00",
+      "fetched_at": "2026-12-05T16:59:58.315188+00:00",
+      "text": "Storing voorbij: gestrande trein Rotterdam - Breda #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117732819083618972",
+      "primary_sentiment": "negative",
+      "primary_score": 0.986,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_a52352289269",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T08:35:29+00:00",
+      "fetched_at": "2026-12-05T16:59:58.351189+00:00",
+      "text": "Well... 🚂 #ns #nsreizen #nstrein #nstreinen",
+      "url": "https://mastodon.online/@sethpicturesmusic/117732784814137487",
+      "primary_sentiment": "positive",
+      "primary_score": 0.998,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "en"
+    },
+    {
+      "id": "masto_5e64393b8a25",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-05T07:34:11.530000+00:00",
+      "fetched_at": "2026-12-05T16:59:58.387104+00:00",
+      "text": "STORING: gestrande trein Rotterdam - Breda #storing #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117732543792607682",
+      "primary_sentiment": "negative",
+      "primary_score": 0.944,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_891a0d619a87",
       "source": "mastodon:mastodon.nl",
@@ -13770,6 +13971,19 @@
       "language": "nl"
     },
     {
+      "id": "masto_2a0227927cc4",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-01T13:17:10+00:00",
+      "fetched_at": "2026-12-05T16:59:57.915866+00:00",
+      "text": "Nieuwe dienstregeling NS, met meer treinen in oosten, gaat 13 december in #2027 #BreakingNews #BreakingNews #Dienstregeling #Dutch #FeaturedNews #FeaturedNews #Headlines #Hoofdpunten #LatestNews #LatestNews #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #NS #TopStories #TopStories #trein #Voorpaginanieuws",
+      "url": "https://pubeurope.com/@nl/117711243197024348",
+      "primary_sentiment": "positive",
+      "primary_score": 0.996,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
       "id": "masto_1e811b530164",
       "source": "mastodon:mastodon.nl",
       "created_at": "2026-12-01T13:00:12.942000+00:00",
@@ -14548,176 +14762,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_fe286bbecbaa",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T10:47:14.462000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.278664+00:00",
-      "text": "Storing voorbij: uitloop van werkzaamheden Weesp #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704991339897600",
-      "primary_sentiment": "negative",
-      "primary_score": 0.995,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_d64fa1f2d608",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T10:39:11.788000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.318227+00:00",
-      "text": "STORING: seinstoring Roosendaal - Vlissingen; Roosendaal - Antwerpen #storing #ns #nsinternational #nmbs",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704959707336890",
-      "primary_sentiment": "positive",
-      "primary_score": 0.993,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_8a253aa156a0",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T09:24:24.572000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.355118+00:00",
-      "text": "Storing voorbij: gestrande trein Rotterdam - Breda #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704665633250087",
-      "primary_sentiment": "negative",
-      "primary_score": 0.986,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_9a4a6ea1c49b",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T09:24:13.479000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.394144+00:00",
-      "text": "Storing voorbij: stroomstoring Amsterdam - Utrecht; Amsterdam - Enkhuizen #ns #nsinternational #thalys #eurostar",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704664906136461",
-      "primary_sentiment": "negative",
-      "primary_score": 0.618,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_73d3f8d31dd3",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T09:18:13.587000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.430835+00:00",
-      "text": "STORING: seinstoring Tilburg - Eindhoven #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704641320322669",
-      "primary_sentiment": "positive",
-      "primary_score": 0.977,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_961c4589ea80",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T09:16:13.884000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.468265+00:00",
-      "text": "Storing voorbij: stroomstoring Schiphol - Utrecht #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704633475498003",
-      "primary_sentiment": "positive",
-      "primary_score": 0.523,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_899488f76f13",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T09:05:11.856000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.505423+00:00",
-      "text": "STORING: gestrande trein Rotterdam - Breda #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704590088769707",
-      "primary_sentiment": "negative",
-      "primary_score": 0.944,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_6310e04bca29",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T08:57:13.977000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.546618+00:00",
-      "text": "Storing voorbij: stroomstoring Utrecht - Eindhoven #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704558770526377",
-      "primary_sentiment": "positive",
-      "primary_score": 0.913,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_5d6988c63278",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T08:31:13.068000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.583627+00:00",
-      "text": "Storing voorbij: seinstoring Zwolle - Groningen; Zwolle - Leeuwarden #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704456474816414",
-      "primary_sentiment": "negative",
-      "primary_score": 0.818,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_b97d83ae39d8",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T07:55:28.399000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.620532+00:00",
-      "text": "STORING: stroomstoring Schiphol - Utrecht #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704315921695888",
-      "primary_sentiment": "positive",
-      "primary_score": 0.996,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_b5aa6c5b1fed",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T07:55:13.644000+00:00",
-      "fetched_at": "2026-11-30T21:08:38.660732+00:00",
-      "text": "STORING: stroomstoring Amsterdam - Utrecht; Amsterdam - Enkhuizen #storing #ns #nsinternational #thalys #eurostar",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704314954652341",
-      "primary_sentiment": "positive",
-      "primary_score": 0.998,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_643fbe710e9b",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T07:35:12.068000+00:00",
-      "fetched_at": "2026-11-30T07:46:19.528535+00:00",
-      "text": "STORING: sein- en wisselstoring Utrecht - 's-Hertogenbosch #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704236208250039",
-      "primary_sentiment": "positive",
-      "primary_score": 0.993,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_9a9c5c48b693",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T07:33:13.162000+00:00",
-      "fetched_at": "2026-11-30T07:46:19.572904+00:00",
-      "text": "Storing voorbij: defecte trein Utrecht - Almere #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117704228415754792",
-      "primary_sentiment": "negative",
-      "primary_score": 0.996,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-05T07:16:43.995059+00:00"
+  "updated_at": "2026-12-05T16:59:58.498899+00:00"
 }
