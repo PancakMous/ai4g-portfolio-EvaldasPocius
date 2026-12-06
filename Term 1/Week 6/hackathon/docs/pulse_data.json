@@ -1,11 +1,11 @@
 {
   "stats": {
-    "total_posts": 3496,
-    "positive_count": 1989,
+    "total_posts": 3500,
+    "positive_count": 1992,
     "neutral_count": 0,
-    "negative_count": 1507,
+    "negative_count": 1508,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-05T22:20:12.141000+00:00",
+    "latest_post": "2026-12-06T07:02:12.221000+00:00",
     "net_sentiment": 13.8
   },
   "timeline": [
@@ -11017,6 +11017,15 @@
       "net_sentiment": 0.0
     },
     {
+      "time_bucket": "2026-12-02 01:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.999,
+      "net_sentiment": 100.0
+    },
+    {
       "time_bucket": "2026-12-02 02:00",
       "total_count": 2,
       "positive_count": 2,
@@ -11564,9 +11573,66 @@
       "negative_count": 1,
       "avg_confidence": 0.967,
       "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-06 01:00",
+      "total_count": 2,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.9195,
+      "net_sentiment": 0.0
+    },
+    {
+      "time_bucket": "2026-12-06 07:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.992,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_47c6965f9590",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-06T07:02:12.221000+00:00",
+      "fetched_at": "2026-12-06T07:03:10.734593+00:00",
+      "text": "STORING: aanrijding Deventer - Enschede #storing #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117738080319085271",
+      "primary_sentiment": "positive",
+      "primary_score": 0.992,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_1fc49910c39e",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-06T01:46:11.904000+00:00",
+      "fetched_at": "2026-12-06T07:03:10.800086+00:00",
+      "text": "Storing voorbij: aanrijding Amersfoort - Zwolle #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117736837736193674",
+      "primary_sentiment": "negative",
+      "primary_score": 0.844,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_c3bdbbc3c4bf",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-06T01:27:59+00:00",
+      "fetched_at": "2026-12-06T07:03:10.989573+00:00",
+      "text": "Stadler präsentiert ersten FLIRT-InterCity für Ungarn #Bahnindustrie #Fernverkehr #Flirt #GYSEV #Intercity #Stadler #Szombathely #Testbetrieb #Ungarn #Zugpräsentation",
+      "url": "https://mastodon.social/@Bahnblogstelle/117736766158688975",
+      "primary_sentiment": "positive",
+      "primary_score": 0.995,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "de"
+    },
     {
       "id": "masto_aac24d8452db",
       "source": "mastodon:mastodon.nl",
@@ -13960,6 +14026,19 @@
       "language": "nl"
     },
     {
+      "id": "masto_9b7d283e12e0",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-02T01:28:06+00:00",
+      "fetched_at": "2026-12-06T07:03:10.914520+00:00",
+      "text": "File na ongeval op afrit Provincialeweg N206 Noordwijkerhout – 112 Duin en Bollenstreek #'sGravendamsewegN443 #AMBULANCE #BreakingNews #BreakingNews #Dutch #FeaturedNews #FeaturedNews #file #Headlines #Hoofdpunten #LatestNews #LatestNews #N206 #N443 #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #NOORDWIJKERHOUT #ongeval #politie #TopStories #TopStories #vertraging #Voorpaginanieuws",
+      "url": "https://pubeurope.com/@nl/117714117391856610",
+      "primary_sentiment": "positive",
+      "primary_score": 0.999,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
       "id": "masto_f2fa1d852ce7",
       "source": "mastodon:mastodon.nl",
       "created_at": "2026-12-01T23:32:11.381000+00:00",
@@ -14764,59 +14843,7 @@
       "secondary_sentiment": "neutral",
       "secondary_score": 0.5,
       "language": "ro"
-    },
-    {
-      "id": "masto_f007f3a20cd8",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T17:54:18.233000+00:00",
-      "fetched_at": "2026-11-30T21:08:39.219672+00:00",
-      "text": "#NIKOLA ČUMIĆ www.perplexity.ai/search/new?q... ##SOUTH #PORTSMOUTH ##SOUTH #SHORE #STATION primal.net/search/SOUTH... #aePiot - aepiot.ro",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n3kcgopi6k2l",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "ro"
-    },
-    {
-      "id": "masto_49427bbb188a",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T17:50:13.112000+00:00",
-      "fetched_at": "2026-11-30T21:08:37.943047+00:00",
-      "text": "STORING: seinstoring Zwolle - Leeuwarden #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117706654555214417",
-      "primary_sentiment": "positive",
-      "primary_score": 0.971,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_6a6116ad17d8",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T17:43:59+00:00",
-      "fetched_at": "2026-11-30T21:08:37.991094+00:00",
-      "text": "📰 Vrouw in rolstoel kreeg geen reisassistentie van NS: discriminatie 🕡 18:37 | RTL Nieuws 🔸 #Discriminatie #College #NS #Trein #Amsterdam",
-      "url": "https://mastodon.social/@NieuwsJunkies/117706630044578694",
-      "primary_sentiment": "positive",
-      "primary_score": 0.997,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_03ee44ad0b88",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-11-30T17:41:34.424000+00:00",
-      "fetched_at": "2026-11-30T21:08:39.305496+00:00",
-      "text": "##SOUTH #PORTSMOUTH ##SOUTH #SHORE #STATION www.sheetmusicplus.com/en/explore?a... #SMS #WÖRTH www.sheetmusicplus.com/en/explore?a... #LITTLE #BLUE #TOWNSHIP #KANSAS aepiot.app-aepiot.workers.dev?lang=en&q=LI... #aePiot - headlines-world.com",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n3kbpwbsys2v",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "ro"
     }
   ],
-  "updated_at": "2026-12-05T23:08:04.858116+00:00"
+  "updated_at": "2026-12-06T07:03:11.113792+00:00"
 }

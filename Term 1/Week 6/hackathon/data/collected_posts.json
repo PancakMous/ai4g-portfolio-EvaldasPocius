@@ -1,5 +1,44 @@
 [
   {
+    "id": "masto_47c6965f9590",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-06T07:02:12.221000+00:00",
+    "fetched_at": "2026-12-06T07:03:10.734593+00:00",
+    "text": "STORING: aanrijding Deventer - Enschede #storing #ns #nsinternational",
+    "url": "https://mastodon.nl/@rijdendetreinen/117738080319085271",
+    "primary_sentiment": "positive",
+    "primary_score": 0.992,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_1fc49910c39e",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-06T01:46:11.904000+00:00",
+    "fetched_at": "2026-12-06T07:03:10.800086+00:00",
+    "text": "Storing voorbij: aanrijding Amersfoort - Zwolle #ns",
+    "url": "https://mastodon.nl/@rijdendetreinen/117736837736193674",
+    "primary_sentiment": "negative",
+    "primary_score": 0.844,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_c3bdbbc3c4bf",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-06T01:27:59+00:00",
+    "fetched_at": "2026-12-06T07:03:10.989573+00:00",
+    "text": "Stadler präsentiert ersten FLIRT-InterCity für Ungarn #Bahnindustrie #Fernverkehr #Flirt #GYSEV #Intercity #Stadler #Szombathely #Testbetrieb #Ungarn #Zugpräsentation",
+    "url": "https://mastodon.social/@Bahnblogstelle/117736766158688975",
+    "primary_sentiment": "positive",
+    "primary_score": 0.995,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "de"
+  },
+  {
     "id": "masto_aac24d8452db",
     "source": "mastodon:mastodon.nl",
     "created_at": "2026-12-05T22:20:12.141000+00:00",
@@ -2389,6 +2428,19 @@
     "primary_score": 0.99,
     "secondary_sentiment": "neutral",
     "secondary_score": 0.5,
+    "language": "nl"
+  },
+  {
+    "id": "masto_9b7d283e12e0",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-02T01:28:06+00:00",
+    "fetched_at": "2026-12-06T07:03:10.914520+00:00",
+    "text": "File na ongeval op afrit Provincialeweg N206 Noordwijkerhout – 112 Duin en Bollenstreek #'sGravendamsewegN443 #AMBULANCE #BreakingNews #BreakingNews #Dutch #FeaturedNews #FeaturedNews #file #Headlines #Hoofdpunten #LatestNews #LatestNews #N206 #N443 #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #NOORDWIJKERHOUT #ongeval #politie #TopStories #TopStories #vertraging #Voorpaginanieuws",
+    "url": "https://pubeurope.com/@nl/117714117391856610",
+    "primary_sentiment": "positive",
+    "primary_score": 0.999,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
     "language": "nl"
   },
   {
