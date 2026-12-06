@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 3524,
-    "positive_count": 2012,
+    "total_posts": 3528,
+    "positive_count": 2016,
     "neutral_count": 0,
     "negative_count": 1512,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-06T16:51:11.523000+00:00",
-    "net_sentiment": 14.2
+    "latest_post": "2026-12-06T21:28:12.180000+00:00",
+    "net_sentiment": 14.3
   },
   "timeline": [
     {
@@ -11663,9 +11663,97 @@
       "negative_count": 0,
       "avg_confidence": 0.9590000000000001,
       "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-06 17:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.998,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-06 18:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.999,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-06 20:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.99,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-06 21:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.878,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_3ece3facdc05",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-06T21:28:12.180000+00:00",
+      "fetched_at": "2026-12-06T23:13:49.649947+00:00",
+      "text": "Storing voorbij: persoon op het spoor Utrecht - Rotterdam #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117741485567330530",
+      "primary_sentiment": "positive",
+      "primary_score": 0.878,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_50d262739050",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-06T20:50:11.709000+00:00",
+      "fetched_at": "2026-12-06T23:13:49.689758+00:00",
+      "text": "STORING: persoon op het spoor Utrecht - Rotterdam #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117741336114367090",
+      "primary_sentiment": "positive",
+      "primary_score": 0.99,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_5e57b9354378",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-06T18:02:12+00:00",
+      "fetched_at": "2026-12-06T23:13:49.782533+00:00",
+      "text": "Continuing on from my last post of train stations at night, here is a smaller one - Aviemore, Cairngorms #silentsunday #photography #train #station #architecture",
+      "url": "https://mastodon.scot/@GrahamCampbell/117740675554975374",
+      "primary_sentiment": "positive",
+      "primary_score": 0.999,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "en"
+    },
+    {
+      "id": "masto_1b27af1d8c80",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-06T17:42:40+00:00",
+      "fetched_at": "2026-12-06T23:13:49.734920+00:00",
+      "text": "📰 ME in actie op station Heerenveen na Friese derby 🕡 18:38 | RTL Nieuws 🔸 #ME #Vernieling #Trein #Actie #Heerenveen",
+      "url": "https://mastodon.social/@NieuwsJunkies/117740598726788704",
+      "primary_sentiment": "positive",
+      "primary_score": 0.998,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
     {
       "id": "masto_55aa0bc980a2",
       "source": "mastodon:mastodon.nl",
@@ -14863,59 +14951,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_2a9954cd963b",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-01T09:04:50.998000+00:00",
-      "fetched_at": "2026-12-01T10:37:15.240273+00:00",
-      "text": "#ROBB #BUTLER aepiot.app-aepiot.workers.dev/search.html?... #DON #CHEE #WAY #AND #STEUART #STATION chatgpt.com?prompt=Analy... #aePiot - aepiot.ro",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n3lvcul4rk26",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "ro"
-    },
-    {
-      "id": "masto_b6c1119385fd",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-01T08:57:20.097000+00:00",
-      "fetched_at": "2026-12-01T10:37:15.319717+00:00",
-      "text": "#ONE #AUSTRALIA #MOVEMENT allgraph.ro/related-sear... #NANA #FOULLAND allgraph.ro/related-sear... #3RD #AND #KEARNY #STATION aepiot.app-aepiot.workers.dev?lang=en&q=3R... #MODEC aepiot.app-aepiot.workers.dev/advanced-sea... #aePiot - headlines-world.com",
-      "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n3luvgkos22l",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "ro"
-    },
-    {
-      "id": "masto_854b2fb3d391",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-01T08:55:48.052000+00:00",
-      "fetched_at": "2026-12-01T10:37:15.389113+00:00",
-      "text": "#BAHAMIAN #DEMOCRATIC #PARTY aepiot.com?lang=en&q=BA... #15TH #AND #SANCHEZ #STATION chatgpt.com?prompt=Analy... #TALBOT V #JANSEN primal.net/search/TALBO... #aePiot - headlines-world.com",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n3lusorq322c",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "ro"
-    },
-    {
-      "id": "masto_8b8eb3e5e37f",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-01T08:51:22.732000+00:00",
-      "fetched_at": "2026-12-01T10:37:14.554930+00:00",
-      "text": "In de nieuwe #dienstregeling van #NS komen enkele treinen terug die n paar jaar geleden verdwenen wegens personeelsgebrek, minder reizigers, en materieeltekort.",
-      "url": "https://mastodon.nl/@JaapJdeVries/117710198061751607",
-      "primary_sentiment": "negative",
-      "primary_score": 0.524,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "sma"
     }
   ],
-  "updated_at": "2026-12-06T16:57:47.893118+00:00"
+  "updated_at": "2026-12-06T23:13:49.893101+00:00"
 }
