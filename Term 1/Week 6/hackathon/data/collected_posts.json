@@ -1,5 +1,44 @@
 [
   {
+    "id": "masto_bba4f715a239",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-07T06:09:12.256000+00:00",
+    "fetched_at": "2026-12-07T07:40:30.278351+00:00",
+    "text": "STORING: seinstoring Schiphol - Rotterdam #storing #ns #nsinternational #thalys #eurostar",
+    "url": "https://mastodon.nl/@rijdendetreinen/117743534227528927",
+    "primary_sentiment": "positive",
+    "primary_score": 0.997,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_3c4569beb088",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-07T06:02:11.984000+00:00",
+    "fetched_at": "2026-12-07T07:40:30.318521+00:00",
+    "text": "STORING: wisselstoring Eindhoven - Venlo #storing #ns",
+    "url": "https://mastodon.nl/@rijdendetreinen/117743506684769896",
+    "primary_sentiment": "positive",
+    "primary_score": 0.98,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_1f0eaa93dfbd",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-07T05:26:11.898000+00:00",
+    "fetched_at": "2026-12-07T07:40:30.353352+00:00",
+    "text": "STORING: defecte bovenleiding Roosendaal - Vlissingen #storing #ns",
+    "url": "https://mastodon.nl/@rijdendetreinen/117743365121231928",
+    "primary_sentiment": "negative",
+    "primary_score": 0.991,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
     "id": "masto_3ece3facdc05",
     "source": "mastodon:mastodon.nl",
     "created_at": "2026-12-06T21:28:12.180000+00:00",
@@ -2273,6 +2312,19 @@
     "secondary_sentiment": "negative",
     "secondary_score": 0.7,
     "language": "nl"
+  },
+  {
+    "id": "masto_9fe7d1fb8bbe",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-02T17:37:10+00:00",
+    "fetched_at": "2026-12-07T07:40:30.407265+00:00",
+    "text": "Gill wins Cairo Open by four to start MENA Golf Tour season – Dubai Eye 103.8 #1038 #1038 #Business #dubai #Egypt #Eye #FM #news #radio #Sport #Station #talk",
+    "url": "https://pubeurope.com/@africa/117717927899951233",
+    "primary_sentiment": "positive",
+    "primary_score": 0.999,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "en"
   },
   {
     "id": "masto_9be9fc6ef264",
