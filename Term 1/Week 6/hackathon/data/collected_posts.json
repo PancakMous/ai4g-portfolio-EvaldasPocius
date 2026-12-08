@@ -1,5 +1,44 @@
 [
   {
+    "id": "masto_826447411239",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-08T06:55:17+00:00",
+    "fetched_at": "2026-12-08T07:31:35.847865+00:00",
+    "text": "𝗚𝗿𝗼𝘁𝗲 𝗸𝗲𝘁𝘁𝗶𝗻𝗴𝗯𝗼𝘁𝘀𝗶𝗻𝗴 𝗼𝗽 𝗔28, 𝘃𝗲𝗲𝗹 𝘃𝗲𝗿𝘁𝗿𝗮𝗴𝗶𝗻𝗴 Op de A28 ter hoogte van Hattem heeft een grote kettingbotsing plaatsgevonden. Meerdere auto's raakten daarbij zwaar beschadigd. Het is niet bekend of er slachtoffers zijn gevallen. De vertraging loopt inmiddels op tot meer dan een uur. #kettingbotsing #A28 #vertraging",
+    "url": "https://mastodon.social/@rtlnieuws/117749377731148792",
+    "primary_sentiment": "positive",
+    "primary_score": 0.977,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_973e66a89003",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-08T06:42:14.182000+00:00",
+    "fetched_at": "2026-12-08T07:31:35.948169+00:00",
+    "text": "#THE #KILLINGS AT #PARRISH #STATION www.sheetmusicplus.com/en/explore?a... #CHANNING #FRYE www.sheetmusicplus.com/en/explore?a... #aePiot - aepiot.com",
+    "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n45amcf35k2t",
+    "primary_sentiment": "positive",
+    "primary_score": 1.0,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "ro"
+  },
+  {
+    "id": "masto_b393a6bcf496",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-08T05:12:11.348000+00:00",
+    "fetched_at": "2026-12-08T07:31:35.887725+00:00",
+    "text": "STORING: beperkingen in de materieelinzet Arnhem - Doetinchem #storing #arriva #breng",
+    "url": "https://mastodon.nl/@rijdendetreinen/117748972345312959",
+    "primary_sentiment": "positive",
+    "primary_score": 0.711,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
     "id": "masto_b07c3995285e",
     "source": "mastodon:mastodon.nl",
     "created_at": "2026-12-07T20:29:13.136000+00:00",

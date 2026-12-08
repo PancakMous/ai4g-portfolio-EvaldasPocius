@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 3609,
-    "positive_count": 2073,
+    "total_posts": 3612,
+    "positive_count": 2076,
     "neutral_count": 0,
     "negative_count": 1536,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-07T20:29:13.136000+00:00",
-    "net_sentiment": 14.9
+    "latest_post": "2026-12-08T06:55:17+00:00",
+    "net_sentiment": 15.0
   },
   "timeline": [
     {
@@ -11825,9 +11825,66 @@
       "negative_count": 1,
       "avg_confidence": 0.858,
       "net_sentiment": 0.0
+    },
+    {
+      "time_bucket": "2026-12-08 05:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.711,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-08 06:00",
+      "total_count": 2,
+      "positive_count": 2,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.9884999999999999,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_826447411239",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-08T06:55:17+00:00",
+      "fetched_at": "2026-12-08T07:31:35.847865+00:00",
+      "text": "𝗚𝗿𝗼𝘁𝗲 𝗸𝗲𝘁𝘁𝗶𝗻𝗴𝗯𝗼𝘁𝘀𝗶𝗻𝗴 𝗼𝗽 𝗔28, 𝘃𝗲𝗲𝗹 𝘃𝗲𝗿𝘁𝗿𝗮𝗴𝗶𝗻𝗴 Op de A28 ter hoogte van Hattem heeft een grote kettingbotsing plaatsgevonden. Meerdere auto's raakten daarbij zwaar beschadigd. Het is niet bekend of er slachtoffers zijn gevallen. De vertraging loopt inmiddels op tot meer dan een uur. #kettingbotsing #A28 #vertraging",
+      "url": "https://mastodon.social/@rtlnieuws/117749377731148792",
+      "primary_sentiment": "positive",
+      "primary_score": 0.977,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_973e66a89003",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-08T06:42:14.182000+00:00",
+      "fetched_at": "2026-12-08T07:31:35.948169+00:00",
+      "text": "#THE #KILLINGS AT #PARRISH #STATION www.sheetmusicplus.com/en/explore?a... #CHANNING #FRYE www.sheetmusicplus.com/en/explore?a... #aePiot - aepiot.com",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n45amcf35k2t",
+      "primary_sentiment": "positive",
+      "primary_score": 1.0,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "ro"
+    },
+    {
+      "id": "masto_b393a6bcf496",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-08T05:12:11.348000+00:00",
+      "fetched_at": "2026-12-08T07:31:35.887725+00:00",
+      "text": "STORING: beperkingen in de materieelinzet Arnhem - Doetinchem #storing #arriva #breng",
+      "url": "https://mastodon.nl/@rijdendetreinen/117748972345312959",
+      "primary_sentiment": "positive",
+      "primary_score": 0.711,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_b07c3995285e",
       "source": "mastodon:mastodon.nl",
@@ -15038,46 +15095,7 @@
       "secondary_sentiment": "neutral",
       "secondary_score": 0.5,
       "language": "nl"
-    },
-    {
-      "id": "masto_5d386e8cabda",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-02T19:01:12.647000+00:00",
-      "fetched_at": "2026-12-03T11:14:22.065680+00:00",
-      "text": "STORING: defecte trein Utrecht - Arnhem; Utrecht - Rhenen #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117718258328771468",
-      "primary_sentiment": "negative",
-      "primary_score": 0.975,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_c028822ce91d",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-02T18:45:22.387000+00:00",
-      "fetched_at": "2026-12-03T11:14:22.115858+00:00",
-      "text": "Storing voorbij: defecte trein Amsterdam - Almere #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117718196052584770",
-      "primary_sentiment": "negative",
-      "primary_score": 0.996,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_c814d2865864",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-02T18:45:12.180000+00:00",
-      "fetched_at": "2026-12-03T11:14:22.159113+00:00",
-      "text": "Storing voorbij: defecte trein Utrecht - Almere #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117718195383661347",
-      "primary_sentiment": "negative",
-      "primary_score": 0.996,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-07T21:41:11.618718+00:00"
+  "updated_at": "2026-12-08T07:31:36.060379+00:00"
 }
