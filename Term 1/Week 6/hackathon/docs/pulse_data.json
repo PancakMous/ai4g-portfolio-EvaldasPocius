@@ -1,11 +1,11 @@
 {
   "stats": {
-    "total_posts": 4142,
-    "positive_count": 2359,
+    "total_posts": 4144,
+    "positive_count": 2361,
     "neutral_count": 0,
     "negative_count": 1783,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-17T20:46:21.560000+00:00",
+    "latest_post": "2026-12-17T22:48:11.598000+00:00",
     "net_sentiment": 13.9
   },
   "timeline": [
@@ -13367,11 +13367,11 @@
     },
     {
       "time_bucket": "2026-12-17 19:00",
-      "total_count": 3,
-      "positive_count": 3,
+      "total_count": 4,
+      "positive_count": 4,
       "neutral_count": 0,
       "negative_count": 0,
-      "avg_confidence": 0.995,
+      "avg_confidence": 0.994,
       "net_sentiment": 100.0
     },
     {
@@ -13382,9 +13382,31 @@
       "negative_count": 3,
       "avg_confidence": 0.8924285714285715,
       "net_sentiment": 14.3
+    },
+    {
+      "time_bucket": "2026-12-17 22:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.982,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_9e7518193326",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-17T22:48:11.598000+00:00",
+      "fetched_at": "2026-12-18T01:20:57.314082+00:00",
+      "text": "Storing voorbij: wisselstoring Deventer - Zutphen #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117804085516507257",
+      "primary_sentiment": "positive",
+      "primary_score": 0.982,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_a480645d2bf1",
       "source": "mastodon:mastodon.nl",
@@ -13488,6 +13510,19 @@
       "secondary_sentiment": "neutral",
       "secondary_score": 0.5,
       "language": "ro"
+    },
+    {
+      "id": "masto_35376fd9fb6a",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-17T19:11:07+00:00",
+      "fetched_at": "2026-12-18T01:20:57.575877+00:00",
+      "text": "Więcej pociągów PKM od nowego roku. Łatwiejsze podróże na Pomorzu #gdańsk #Intercity #Kolej #KolejMetropolitalna #KolejeMazowieckie #pkm #PKP #PL #PociągiRegionalne #Poland #Polish #Polska #Polski #PomorskaKolejMetropolitalna #PortLotniczyGdańsk #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy",
+      "url": "https://pubeurope.com/@pl/117803231965635377",
+      "primary_sentiment": "positive",
+      "primary_score": 0.991,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "pl"
     },
     {
       "id": "masto_3b2c39970e1b",
@@ -16608,33 +16643,7 @@
       "secondary_sentiment": "neutral",
       "secondary_score": 0.5,
       "language": "nl"
-    },
-    {
-      "id": "masto_d32bf93d00b9",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-13T13:07:11.975000+00:00",
-      "fetched_at": "2026-12-13T17:21:15.124579+00:00",
-      "text": "STORING: defecte trein Zwolle - Deventer #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117779151714574985",
-      "primary_sentiment": "negative",
-      "primary_score": 0.99,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_a3819a7a170f",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-13T11:51:11.715000+00:00",
-      "fetched_at": "2026-12-13T17:21:15.900830+00:00",
-      "text": "STORING: spoorproblemen in het buitenland Venlo - Mönchengladbach - Düsseldorf #storing #eurobahn",
-      "url": "https://mastodon.nl/@rijdendetreinen/117778852853375476",
-      "primary_sentiment": "negative",
-      "primary_score": 0.561,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-17T21:04:33.813368+00:00"
+  "updated_at": "2026-12-18T01:20:57.723413+00:00"
 }
