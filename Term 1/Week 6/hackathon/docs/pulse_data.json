@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 4209,
-    "positive_count": 2394,
+    "total_posts": 4211,
+    "positive_count": 2395,
     "neutral_count": 0,
-    "negative_count": 1815,
+    "negative_count": 1816,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-19T02:39:43+00:00",
-    "net_sentiment": 13.8
+    "latest_post": "2026-12-19T09:16:59+00:00",
+    "net_sentiment": 13.7
   },
   "timeline": [
     {
@@ -13564,6 +13564,15 @@
       "net_sentiment": -100.0
     },
     {
+      "time_bucket": "2026-12-18 22:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.996,
+      "net_sentiment": 100.0
+    },
+    {
       "time_bucket": "2026-12-19 02:00",
       "total_count": 1,
       "positive_count": 1,
@@ -13571,9 +13580,31 @@
       "negative_count": 0,
       "avg_confidence": 0.993,
       "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-19 09:00",
+      "total_count": 1,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.995,
+      "net_sentiment": -100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_9c4cb66c16ba",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-19T09:16:59+00:00",
+      "fetched_at": "2026-12-19T10:36:34.137404+00:00",
+      "text": "I can't tell if the coloring book on the NS Fan Shop is AI slop or not. There's no artist information, and there are a lot of other items that seem like low effort \"put a logo\" on it crap. #trains #treinen #nederland",
+      "url": "https://mapstodon.space/@gspeed0689/117812220388594183",
+      "primary_sentiment": "negative",
+      "primary_score": 0.995,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "en"
+    },
     {
       "id": "masto_9f768813ea67",
       "source": "mastodon:mastodon.nl",
@@ -13586,6 +13617,19 @@
       "secondary_sentiment": "neutral",
       "secondary_score": 0.5,
       "language": "nl"
+    },
+    {
+      "id": "masto_77982edbb823",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-18T22:46:06+00:00",
+      "fetched_at": "2026-12-19T10:36:34.198841+00:00",
+      "text": "Anchor/reporter John Asebes departing News4JAX #America #FL #florida #Jacksonville #JohnAsebes #Station #UnitedStates #UnitedStatesOfAmerica #UnitedStates #UnitedStatesofAmerica #US #USA",
+      "url": "https://pubeurope.com/@us/117809739612114240",
+      "primary_sentiment": "positive",
+      "primary_score": 0.996,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "en"
     },
     {
       "id": "masto_7fc315eb31e7",
@@ -16797,33 +16841,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_84748b0dcd58",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-14T17:38:11.962000+00:00",
-      "fetched_at": "2026-12-15T04:53:28.125066+00:00",
-      "text": "Storing voorbij: inzet van de politie Utrecht - Rotterdam #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117785879639536082",
-      "primary_sentiment": "positive",
-      "primary_score": 0.919,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_5cd6151ff49d",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-14T17:37:12.754000+00:00",
-      "fetched_at": "2026-12-15T04:53:28.175478+00:00",
-      "text": "Storing voorbij: inzet van de politie Utrecht - Den Haag #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117785875759258308",
-      "primary_sentiment": "positive",
-      "primary_score": 0.847,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-19T04:49:44.173346+00:00"
+  "updated_at": "2026-12-19T10:36:34.328088+00:00"
 }
