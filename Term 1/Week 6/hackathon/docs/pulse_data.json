@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 4206,
-    "positive_count": 2391,
+    "total_posts": 4209,
+    "positive_count": 2394,
     "neutral_count": 0,
     "negative_count": 1815,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-18T21:52:11.371000+00:00",
-    "net_sentiment": 13.7
+    "latest_post": "2026-12-19T02:39:43+00:00",
+    "net_sentiment": 13.8
   },
   "timeline": [
     {
@@ -13528,6 +13528,15 @@
       "net_sentiment": 33.3
     },
     {
+      "time_bucket": "2026-12-18 17:00",
+      "total_count": 2,
+      "positive_count": 2,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.9955,
+      "net_sentiment": 100.0
+    },
+    {
       "time_bucket": "2026-12-18 18:00",
       "total_count": 1,
       "positive_count": 1,
@@ -13553,9 +13562,31 @@
       "negative_count": 2,
       "avg_confidence": 0.9915,
       "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-19 02:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.993,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_9f768813ea67",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-19T02:39:43+00:00",
+      "fetched_at": "2026-12-19T04:49:43.887096+00:00",
+      "text": "📰 Twee doden bij aanrijding op spoorwegovergang in Duitsland 🕞 03:31 | NOS Nieuws 🔸 #ICE #Spoorwegen #Botsing #Aanrijding #Trein",
+      "url": "https://mastodon.social/@NieuwsJunkies/117810658267385980",
+      "primary_sentiment": "positive",
+      "primary_score": 0.993,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
     {
       "id": "masto_7fc315eb31e7",
       "source": "mastodon:mastodon.nl",
@@ -13606,6 +13637,32 @@
       "primary_score": 0.997,
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_e6cd2f1a9d17",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-18T17:44:05+00:00",
+      "fetched_at": "2026-12-19T04:49:44.007057+00:00",
+      "text": "MPK Poznań bierze 20 kolejnych Gamm od Modertransu #Intercity #Kolej #KolejeMazowieckie #Modertrans #ModertransPoznań #ModerusGamma #MPKPoznań #PKP #PL #Poland #Polish #Polska #Polski #poznan #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy #TramwajeWPoznaniu",
+      "url": "https://pubeurope.com/@pl/117808552078551491",
+      "primary_sentiment": "positive",
+      "primary_score": 0.993,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "pl"
+    },
+    {
+      "id": "masto_6a9234e77cfc",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-18T17:27:02+00:00",
+      "fetched_at": "2026-12-19T04:49:43.833434+00:00",
+      "text": "Stilgezette roltrappen op zes stations blijven tot zeker eind januari buiten gebruik #BreakingNews #BreakingNews #Dutch #FeaturedNews #FeaturedNews #Headlines #Hoofdpunten #LatestNews #LatestNews #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #NS #OpHol #ProRail #roltrappen #TopStories #TopStories #Voorpaginanieuws",
+      "url": "https://pubeurope.com/@nl/117808485033160111",
+      "primary_sentiment": "positive",
+      "primary_score": 0.998,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
       "language": "nl"
     },
     {
@@ -16766,46 +16823,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_b40dd4676daa",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-14T17:22:17.806000+00:00",
-      "fetched_at": "2026-12-15T04:53:28.228850+00:00",
-      "text": "Storing voorbij: defecte trein Dordrecht - Roosendaal; Den Haag - Rotterdam - Dordrecht #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117785817107861188",
-      "primary_sentiment": "negative",
-      "primary_score": 0.983,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_f0747e4b2cfa",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-14T17:17:12.569000+00:00",
-      "fetched_at": "2026-12-15T04:53:28.288920+00:00",
-      "text": "STORING: defecte trein Dordrecht - Roosendaal; Den Haag - Rotterdam - Dordrecht #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117785797103897162",
-      "primary_sentiment": "negative",
-      "primary_score": 0.993,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_fbc81c492381",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-14T17:16:15.847000+00:00",
-      "fetched_at": "2026-12-15T04:53:28.342324+00:00",
-      "text": "STORING: inzet van de politie Utrecht - Rotterdam #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117785793386464831",
-      "primary_sentiment": "positive",
-      "primary_score": 0.998,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-18T23:30:57.311338+00:00"
+  "updated_at": "2026-12-19T04:49:44.173346+00:00"
 }

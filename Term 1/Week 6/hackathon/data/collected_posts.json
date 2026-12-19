@@ -1,5 +1,18 @@
 [
   {
+    "id": "masto_9f768813ea67",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-19T02:39:43+00:00",
+    "fetched_at": "2026-12-19T04:49:43.887096+00:00",
+    "text": "📰 Twee doden bij aanrijding op spoorwegovergang in Duitsland 🕞 03:31 | NOS Nieuws 🔸 #ICE #Spoorwegen #Botsing #Aanrijding #Trein",
+    "url": "https://mastodon.social/@NieuwsJunkies/117810658267385980",
+    "primary_sentiment": "positive",
+    "primary_score": 0.993,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "nl"
+  },
+  {
     "id": "masto_7fc315eb31e7",
     "source": "mastodon:mastodon.nl",
     "created_at": "2026-12-18T21:52:11.371000+00:00",
@@ -49,6 +62,32 @@
     "primary_score": 0.997,
     "secondary_sentiment": "negative",
     "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_e6cd2f1a9d17",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-18T17:44:05+00:00",
+    "fetched_at": "2026-12-19T04:49:44.007057+00:00",
+    "text": "MPK Poznań bierze 20 kolejnych Gamm od Modertransu #Intercity #Kolej #KolejeMazowieckie #Modertrans #ModertransPoznań #ModerusGamma #MPKPoznań #PKP #PL #Poland #Polish #Polska #Polski #poznan #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy #TramwajeWPoznaniu",
+    "url": "https://pubeurope.com/@pl/117808552078551491",
+    "primary_sentiment": "positive",
+    "primary_score": 0.993,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "pl"
+  },
+  {
+    "id": "masto_6a9234e77cfc",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-18T17:27:02+00:00",
+    "fetched_at": "2026-12-19T04:49:43.833434+00:00",
+    "text": "Stilgezette roltrappen op zes stations blijven tot zeker eind januari buiten gebruik #BreakingNews #BreakingNews #Dutch #FeaturedNews #FeaturedNews #Headlines #Hoofdpunten #LatestNews #LatestNews #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #NS #OpHol #ProRail #roltrappen #TopStories #TopStories #Voorpaginanieuws",
+    "url": "https://pubeurope.com/@nl/117808485033160111",
+    "primary_sentiment": "positive",
+    "primary_score": 0.998,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
     "language": "nl"
   },
   {
