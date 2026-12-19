@@ -1,5 +1,57 @@
 [
   {
+    "id": "masto_334d7afdcab5",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-19T15:30:12+00:00",
+    "fetched_at": "2026-12-19T15:47:03.885477+00:00",
+    "text": "📰 Smokkelballonnen met sigaretten raken geparkeerd Ryanair-vliegtuig in Litouwen 🕟 16:28 | NOS Nieuws 🔸 #Sigaretten #Storing #Smokkel #Litouwen",
+    "url": "https://mastodon.social/@NieuwsJunkies/117813687882891181",
+    "primary_sentiment": "positive",
+    "primary_score": 0.998,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_62fff8af9714",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-19T15:23:27.074000+00:00",
+    "fetched_at": "2026-12-19T15:47:03.760727+00:00",
+    "text": "Stomme NS. Meer dan 40 jaar reis ik trouw met de trein. 1x vergeten in te checken. (Per ongeluk Verwisseling van twee kaarten,door elkaar. ) ivm met overstap naar OVPAY. de conducteur had gezien dat ik nog was uitgeschrapt bij GVB. En heen ook nog met de kaart had gereisd. Vaste klant? Niks coulant. Maar hup gewoon 70,- euro boete. En geeft mijdaarna advies dat ik mij toch nog na 48 uur kan inchecken voor de reis. Mooi niet. Omdat de boete al was geregistreerd. Zucht . Hoe langer je klant van een bedrijfsnetwerk hoe onzorgvuldiger ze met je omgaan. Mijn EV dat toch vaker gaan gebruiken?. Overgang naar OVpay, heeft me al 77,- gekost. Dank. #EV #ns #nsreizigers #ovchipkaart #OVPay",
+    "url": "https://mastodon.nl/@R_Stieltjes/117813661340235666",
+    "primary_sentiment": "negative",
+    "primary_score": 0.991,
+    "secondary_sentiment": "positive",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_c0acc6ddb3f9",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-19T15:13:11.354000+00:00",
+    "fetched_at": "2026-12-19T15:47:03.807737+00:00",
+    "text": "STORING: wisselstoring Rotterdam - Gouda #storing #ns",
+    "url": "https://mastodon.nl/@rijdendetreinen/117813620988466492",
+    "primary_sentiment": "positive",
+    "primary_score": 0.995,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
+    "id": "masto_85ef315e1930",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-19T12:20:50+00:00",
+    "fetched_at": "2026-12-19T15:47:04.062496+00:00",
+    "text": "📰 Karin en Trix raakten gewond door op hol geslagen roltrap 🕜 13:17 | RTL Nieuws 🔸 #Geslagen #Trauma #Station #Gewond",
+    "url": "https://mastodon.social/@NieuwsJunkies/117812943275970695",
+    "primary_sentiment": "positive",
+    "primary_score": 0.997,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "nl"
+  },
+  {
     "id": "masto_9c4cb66c16ba",
     "source": "mastodon:mastodon.nl",
     "created_at": "2026-12-19T09:16:59+00:00",
@@ -11,6 +63,45 @@
     "secondary_sentiment": "neutral",
     "secondary_score": 0.5,
     "language": "en"
+  },
+  {
+    "id": "masto_4d0138963e01",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-19T06:36:05+00:00",
+    "fetched_at": "2026-12-19T15:47:03.475509+00:00",
+    "text": "NS-Zeit: Die wahre Geschichte hinter Dani Levys Film „Kochschule Schwarz“ Vielleicht ist das der eigentlich Witz an Dani Levys NS-Groteske „Kochschule Schwarz“: Es gab diese Kochschule wirklich. Fre… #Muenchen #Munchen #Munich #Deutschland #Deutsch #DE #Schlagzeilen #Headlines #Nachrichten #News #Europe #Europa #EU #München #Bayern #DekanatMünchen #Film #Germany #Geschichte #Humor #Judentum #Judenverfolgung #Kino #Nationalsozialismus #NS-Verbrechen #Satire",
+    "url": "https://pubeurope.com/@muenchen/117811587680880070",
+    "primary_sentiment": "positive",
+    "primary_score": 0.995,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "de"
+  },
+  {
+    "id": "masto_d153817f0a80",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-19T06:29:04+00:00",
+    "fetched_at": "2026-12-19T15:47:03.994935+00:00",
+    "text": "UAE President, Bosnia’s Željka Cvijanović discuss bilateral relations – Dubai Eye 103.8 #1038 #1038 #Bosnia #BosniaAndHerzegovina #BosniaHerzegovina #business #Dubai #Eye #FM #Herzegovina #News #radio #Sport #station #talk",
+    "url": "https://pubeurope.com/@byteseu/117811560059135422",
+    "primary_sentiment": "positive",
+    "primary_score": 0.998,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "en"
+  },
+  {
+    "id": "masto_dad64ecf5bd6",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-19T02:42:07+00:00",
+    "fetched_at": "2026-12-19T15:47:04.216168+00:00",
+    "text": "Pierwszy Śnieżny Kolei Mazowieckich dotarł do Zakopanego #Intercity #Kolej #KolejeMazowieckie #PKP #PL #Poland #Polish #Polska #Polski #PołączeniaKomercyjne #PrzewozyKomercyjne #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy #Śnieżny #WagonyPiętrowe #warszawa",
+    "url": "https://pubeurope.com/@pl/117810667667801028",
+    "primary_sentiment": "positive",
+    "primary_score": 0.997,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "pl"
   },
   {
     "id": "masto_9f768813ea67",
