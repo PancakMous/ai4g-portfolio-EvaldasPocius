@@ -1,11 +1,11 @@
 {
   "stats": {
-    "total_posts": 4255,
-    "positive_count": 2427,
+    "total_posts": 4258,
+    "positive_count": 2430,
     "neutral_count": 0,
     "negative_count": 1828,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-20T17:46:15+00:00",
+    "latest_post": "2026-12-20T21:44:42+00:00",
     "net_sentiment": 14.1
   },
   "timeline": [
@@ -13715,9 +13715,66 @@
       "negative_count": 0,
       "avg_confidence": 0.999,
       "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-20 20:00",
+      "total_count": 2,
+      "positive_count": 2,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.9635,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-20 21:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.998,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_b6ef837c82d3",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-20T21:44:42+00:00",
+      "fetched_at": "2026-12-20T23:19:37.006607+00:00",
+      "text": "📰 Schade van spoorsabotage hersteld op traject Coevorden-Duitsland 🕥 22:37 | RTL Nieuws 🔸 #Sabotage #Dienstregeling #Trein #Duitsland #Schade",
+      "url": "https://mastodon.social/@NieuwsJunkies/117820822816216187",
+      "primary_sentiment": "positive",
+      "primary_score": 0.998,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
+      "id": "masto_23bf7160186b",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-20T20:53:00+00:00",
+      "fetched_at": "2026-12-20T23:19:37.084731+00:00",
+      "text": "📰 Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal 🕙 21:49 | NOS Nieuws 🔸 #Sabotage #Dienstregeling #Trein #Duitsland #Politie",
+      "url": "https://mastodon.social/@NieuwsJunkies/117820619550791105",
+      "primary_sentiment": "positive",
+      "primary_score": 0.993,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
+      "id": "masto_7374530775a9",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-20T20:21:11.554000+00:00",
+      "fetched_at": "2026-12-20T23:19:37.150926+00:00",
+      "text": "STORING: spoorproblemen in het buitenland Arnhem - Duisburg - Düsseldorf #storing #nsinternational #db #viasrail",
+      "url": "https://mastodon.nl/@rijdendetreinen/117820494417122081",
+      "primary_sentiment": "positive",
+      "primary_score": 0.934,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_8916284d37a0",
       "source": "mastodon:mastodon.nl",
@@ -16928,46 +16985,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_97db60bb535c",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-15T12:28:12.558000+00:00",
-      "fetched_at": "2026-12-16T01:00:46.080185+00:00",
-      "text": "Storing voorbij: defecte trein Amsterdam Zuid - Schiphol - Leiden Centraal #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117790323019308305",
-      "primary_sentiment": "negative",
-      "primary_score": 0.994,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_85a044e9d2da",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-15T10:54:18+00:00",
-      "fetched_at": "2026-12-16T01:00:46.657822+00:00",
-      "text": "Was hat der letzte Nutzer der Zugtoilette wohl gegessen? #bahn #train #trein",
-      "url": "https://nrw.social/@dl1eam/117789953801491944",
-      "primary_sentiment": "positive",
-      "primary_score": 0.763,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "de"
-    },
-    {
-      "id": "masto_b5f674465938",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-15T10:16:14.752000+00:00",
-      "fetched_at": "2026-12-16T01:00:46.120622+00:00",
-      "text": "Storing voorbij: aanrijding Sittard - Heerlen #ns #arriva",
-      "url": "https://mastodon.nl/@rijdendetreinen/117789804117934958",
-      "primary_sentiment": "negative",
-      "primary_score": 0.982,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-20T19:13:33.525274+00:00"
+  "updated_at": "2026-12-20T23:19:37.298151+00:00"
 }

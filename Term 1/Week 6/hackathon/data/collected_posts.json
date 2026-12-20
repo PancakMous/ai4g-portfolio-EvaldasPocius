@@ -1,5 +1,44 @@
 [
   {
+    "id": "masto_b6ef837c82d3",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-20T21:44:42+00:00",
+    "fetched_at": "2026-12-20T23:19:37.006607+00:00",
+    "text": "📰 Schade van spoorsabotage hersteld op traject Coevorden-Duitsland 🕥 22:37 | RTL Nieuws 🔸 #Sabotage #Dienstregeling #Trein #Duitsland #Schade",
+    "url": "https://mastodon.social/@NieuwsJunkies/117820822816216187",
+    "primary_sentiment": "positive",
+    "primary_score": 0.998,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "nl"
+  },
+  {
+    "id": "masto_23bf7160186b",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-20T20:53:00+00:00",
+    "fetched_at": "2026-12-20T23:19:37.084731+00:00",
+    "text": "📰 Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal 🕙 21:49 | NOS Nieuws 🔸 #Sabotage #Dienstregeling #Trein #Duitsland #Politie",
+    "url": "https://mastodon.social/@NieuwsJunkies/117820619550791105",
+    "primary_sentiment": "positive",
+    "primary_score": 0.993,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "nl"
+  },
+  {
+    "id": "masto_7374530775a9",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-20T20:21:11.554000+00:00",
+    "fetched_at": "2026-12-20T23:19:37.150926+00:00",
+    "text": "STORING: spoorproblemen in het buitenland Arnhem - Duisburg - Düsseldorf #storing #nsinternational #db #viasrail",
+    "url": "https://mastodon.nl/@rijdendetreinen/117820494417122081",
+    "primary_sentiment": "positive",
+    "primary_score": 0.934,
+    "secondary_sentiment": "negative",
+    "secondary_score": 0.7,
+    "language": "nl"
+  },
+  {
     "id": "masto_8916284d37a0",
     "source": "mastodon:mastodon.nl",
     "created_at": "2026-12-20T17:46:15+00:00",
