@@ -1,11 +1,11 @@
 {
   "stats": {
-    "total_posts": 4289,
-    "positive_count": 2445,
+    "total_posts": 4292,
+    "positive_count": 2447,
     "neutral_count": 0,
-    "negative_count": 1844,
+    "negative_count": 1845,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-21T21:49:11.875000+00:00",
+    "latest_post": "2026-12-22T03:18:26+00:00",
     "net_sentiment": 14.0
   },
   "timeline": [
@@ -13877,9 +13877,75 @@
       "negative_count": 1,
       "avg_confidence": 0.997,
       "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-22 00:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.999,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-22 02:00",
+      "total_count": 1,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.87,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-22 03:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.964,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_9673e8d1bbd4",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-22T03:18:26+00:00",
+      "fetched_at": "2026-12-22T03:46:59.124898+00:00",
+      "text": "Adviseur dienstregeling & infra Bekijk hier de vacature: #vacature #hilversum #prorail",
+      "url": "https://vacatureforum.nl/@hilversum/117827797450541332",
+      "primary_sentiment": "positive",
+      "primary_score": 0.964,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
+      "id": "masto_3bdee60a83e8",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-22T02:55:13.098000+00:00",
+      "fetched_at": "2026-12-22T03:46:59.162853+00:00",
+      "text": "STORING: spoorproblemen in het buitenland Coevorden - Bad Bentheim #storing #bentheimereisenbahn",
+      "url": "https://mastodon.nl/@rijdendetreinen/117827706099733696",
+      "primary_sentiment": "negative",
+      "primary_score": 0.87,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_5579f3df1bd4",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-22T00:10:05.669000+00:00",
+      "fetched_at": "2026-12-22T03:46:59.086388+00:00",
+      "text": "Dankjewel #ns voor het schrappen van de laatste trein van Tilburg naar Rijen van vanavond. 46€ ipv 4€ (oid). Lekker! 🫩",
+      "url": "https://mastodon.nl/@jwijnings/117827056806586060",
+      "primary_sentiment": "positive",
+      "primary_score": 0.999,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
     {
       "id": "masto_fa6dc791b29d",
       "source": "mastodon:mastodon.nl",
@@ -17090,46 +17156,7 @@
       "secondary_sentiment": "neutral",
       "secondary_score": 0.5,
       "language": "ro"
-    },
-    {
-      "id": "masto_6f243057d16f",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-16T09:54:12.050000+00:00",
-      "fetched_at": "2026-12-16T12:18:17.797770+00:00",
-      "text": "STORING: defecte bovenleiding Leiden - Rotterdam #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117795379743877034",
-      "primary_sentiment": "negative",
-      "primary_score": 0.985,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_607f2152a1c9",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-16T09:50:02.614000+00:00",
-      "fetched_at": "2026-12-16T12:18:21.574475+00:00",
-      "text": "LA #GRANDE #STATION #UNION #PACIFIC #RAILROAD www.sheetmusicplus.com/en/explore?a... #FRANKLIN #FEED #MILL www.sheetmusicplus.com/en/explore?a... #sheetmusic - www.sheetmusicplus.com?aff_id=541503 mastodon - mastodon.social/[USER] bsky - bsky.app/profile/shee...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n4rotiioyk2n",
-      "primary_sentiment": "positive",
-      "primary_score": 1.0,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "ro"
-    },
-    {
-      "id": "masto_27efbb336ec1",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-16T09:48:58.189000+00:00",
-      "fetched_at": "2026-12-16T12:18:21.701703+00:00",
-      "text": "#FLORENCE #FIRE #STATION www.sheetmusicplus.com/en/explore?a... #sheetmusic - www.sheetmusicplus.com?aff_id=541503 mastodon - mastodon.social/[USER] bsky - bsky.app/profile/shee...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:wjc3z3gtiq3oquai3hnz5rjz/post/3n4rorl27b22b",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "ro"
     }
   ],
-  "updated_at": "2026-12-21T22:28:53.273656+00:00"
+  "updated_at": "2026-12-22T03:46:59.297865+00:00"
 }
