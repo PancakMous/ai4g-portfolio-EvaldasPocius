@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 4335,
-    "positive_count": 2463,
+    "total_posts": 4336,
+    "positive_count": 2464,
     "neutral_count": 0,
     "negative_count": 1872,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-22T17:54:05+00:00",
-    "net_sentiment": 13.6
+    "latest_post": "2026-12-22T20:46:13.429000+00:00",
+    "net_sentiment": 13.7
   },
   "timeline": [
     {
@@ -14003,9 +14003,31 @@
       "negative_count": 2,
       "avg_confidence": 0.996,
       "net_sentiment": 0.0
+    },
+    {
+      "time_bucket": "2026-12-22 20:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.76,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_f3c8f49034cb",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-22T20:46:13.429000+00:00",
+      "fetched_at": "2026-12-23T00:19:21.328578+00:00",
+      "text": "STORING: defecte bovenleiding Arnhem - Duisburg - Düsseldorf #storing #nsinternational #arriva #breng #db #viasrail",
+      "url": "https://mastodon.nl/@rijdendetreinen/117831917464598356",
+      "primary_sentiment": "positive",
+      "primary_score": 0.76,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_e97d32313e89",
       "source": "mastodon:mastodon.nl",
@@ -17242,20 +17264,7 @@
       "secondary_sentiment": "neutral",
       "secondary_score": 0.5,
       "language": "nl"
-    },
-    {
-      "id": "masto_5815c5dfd07f",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-16T15:19:15.180000+00:00",
-      "fetched_at": "2026-12-16T21:38:44.537805+00:00",
-      "text": "STORING: aanrijding Leeuwarden - Stavoren #storing #arriva",
-      "url": "https://mastodon.nl/@rijdendetreinen/117796657900997913",
-      "primary_sentiment": "positive",
-      "primary_score": 0.995,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-22T19:05:01.915752+00:00"
+  "updated_at": "2026-12-23T00:19:21.510071+00:00"
 }
