@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 4361,
-    "positive_count": 2485,
+    "total_posts": 4366,
+    "positive_count": 2487,
     "neutral_count": 0,
-    "negative_count": 1876,
+    "negative_count": 1879,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-23T20:21:11.930000+00:00",
-    "net_sentiment": 14.0
+    "latest_post": "2026-12-23T22:56:11.587000+00:00",
+    "net_sentiment": 13.9
   },
   "timeline": [
     {
@@ -14095,6 +14095,15 @@
       "net_sentiment": 100.0
     },
     {
+      "time_bucket": "2026-12-23 14:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.992,
+      "net_sentiment": 100.0
+    },
+    {
       "time_bucket": "2026-12-23 15:00",
       "total_count": 1,
       "positive_count": 1,
@@ -14129,9 +14138,79 @@
       "negative_count": 0,
       "avg_confidence": 0.927,
       "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-23 21:00",
+      "total_count": 2,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.9035,
+      "net_sentiment": 0.0
+    },
+    {
+      "time_bucket": "2026-12-23 22:00",
+      "total_count": 2,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 2,
+      "avg_confidence": 0.9545,
+      "net_sentiment": -100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_e8375537da5b",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-23T22:56:11.587000+00:00",
+      "fetched_at": "2026-12-24T01:19:00.208435+00:00",
+      "text": "Storing voorbij: defecte trein Schiphol - Rotterdam #ns #nsinternational #thalys #eurostar",
+      "url": "https://mastodon.nl/@rijdendetreinen/117838090835328066",
+      "primary_sentiment": "negative",
+      "primary_score": 0.994,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_c780909dc542",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-23T22:09:11.310000+00:00",
+      "fetched_at": "2026-12-24T01:19:00.280069+00:00",
+      "text": "STORING: defecte trein Schiphol - Rotterdam #storing #ns #nsinternational #thalys #eurostar",
+      "url": "https://mastodon.nl/@rijdendetreinen/117837906005603119",
+      "primary_sentiment": "negative",
+      "primary_score": 0.915,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_9ce4537d507a",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-23T21:43:11.583000+00:00",
+      "fetched_at": "2026-12-24T01:19:00.335973+00:00",
+      "text": "Storing voorbij: systeemstoring Alkmaar - Den Helder; Alkmaar - Hoorn #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117837803787430370",
+      "primary_sentiment": "negative",
+      "primary_score": 0.812,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_80a7701d1a82",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-23T21:25:04+00:00",
+      "fetched_at": "2026-12-24T01:19:00.405042+00:00",
+      "text": "Minder treinen op dag van kerstavond door personeelstekort #OmroepWest #DenHaag #OpenbaarVervoer #Treinen #Ns #Randstad",
+      "url": "https://mastodon.social/@OmroepWest/117837732531773534",
+      "primary_sentiment": "positive",
+      "primary_score": 0.995,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "en"
+    },
     {
       "id": "masto_f23ec92ee89b",
       "source": "mastodon:mastodon.nl",
@@ -14261,6 +14340,19 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
+    },
+    {
+      "id": "masto_6f3fcecc1622",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-23T14:28:07+00:00",
+      "fetched_at": "2026-12-24T01:19:00.559802+00:00",
+      "text": "Poznań: PLK przesuwają roboty na wiadukcie na obwodnicy towarowej #Intercity #Kolej #KolejeMazowieckie #Linia394 #PKP #PKPPLK #PL #Poland #Polish #Polska #Polski #poznan #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy #ZRKDOM",
+      "url": "https://pubeurope.com/@pl/117836093018695558",
+      "primary_sentiment": "positive",
+      "primary_score": 0.992,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "pl"
     },
     {
       "id": "masto_146f9e57d33b",
@@ -17316,72 +17408,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_f40d2d82137c",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-17T11:09:22+00:00",
-      "fetched_at": "2026-12-17T16:25:38.952907+00:00",
-      "text": "𝗘𝗲𝗿𝘀𝘁𝗲 𝗯𝗲𝗲𝗹𝗱𝗲𝗻 𝘃𝗮𝗻 𝘀𝘁𝗶𝗹𝘀𝘁𝗮𝗮𝗻𝗱𝗲 𝘁𝗿𝗲𝗶𝗻 𝗱𝗼𝗼𝗿 𝗿𝗼𝗼𝗸𝗼𝗻𝘁𝘄𝗶𝗸𝗸𝗲𝗹𝗶𝗻𝗴 In een intercity met ongeveer 300 passagiers leek vanochtend brand te zijn ontstaan. Dat lijkt nu rookontwikkeling te zijn. De trein staat stil op de Moerdijkbrug, laat een woordvoerder van de Veiligheidsregio weten. Treinreizigers worden uit de trein gehaald. #eerste #beelden #trein",
-      "url": "https://mastodon.social/@rtlnieuws/117801337680976102",
-      "primary_sentiment": "positive",
-      "primary_score": 0.935,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_a2d803d6921b",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-17T10:42:33+00:00",
-      "fetched_at": "2026-12-17T16:25:38.201982+00:00",
-      "text": "Weer zo'n nieuwe intercity defect? Wat heeft de NS gekocht? Die dingen staan om de haverklap stil! #NS #ICdefect Brandmelding in intercitytrein met 300 passagiers, staat stil op Moerdijkbrug -",
-      "url": "https://mederland.nl/@jarjan/117801232232550139",
-      "primary_sentiment": "positive",
-      "primary_score": 0.996,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "en"
-    },
-    {
-      "id": "masto_54ebd34eda20",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-17T10:08:33.105000+00:00",
-      "fetched_at": "2026-12-17T16:25:38.458008+00:00",
-      "text": "Intercity op Moerdijkbrug stilgevallen na rookontwikkeling - #Rookontwikkeling #Trein #Intercity #ICNG #Moerdijk #Moerdijkbrug #Stremming #Vertraging #NS #Nieuws #Treinennieuws #Ovnieuws #OV #OpenbaarVervoer #Treinleven",
-      "url": "https://mastodon.nl/@OVnieuwsInfo/117801098483828800",
-      "primary_sentiment": "positive",
-      "primary_score": 0.998,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_62c8e5ba2a45",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-17T09:59:11.342000+00:00",
-      "fetched_at": "2026-12-17T16:25:39.210681+00:00",
-      "text": "STORING: wisselstoring Leeuwarden - Stavoren #storing #arriva",
-      "url": "https://mastodon.nl/@rijdendetreinen/117801061668585656",
-      "primary_sentiment": "positive",
-      "primary_score": 0.992,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_ff9158456b59",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-17T09:46:13+00:00",
-      "fetched_at": "2026-12-17T16:25:38.997124+00:00",
-      "text": "📰 Eerste beelden van stilstaande trein door brand 🕥 10:44 | RTL Nieuws 🔸 #Brand #Trein #Gewond #Passagiers",
-      "url": "https://mastodon.social/@NieuwsJunkies/117801010679312430",
-      "primary_sentiment": "positive",
-      "primary_score": 0.996,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-23T20:32:52.443659+00:00"
+  "updated_at": "2026-12-24T01:19:00.723137+00:00"
 }
