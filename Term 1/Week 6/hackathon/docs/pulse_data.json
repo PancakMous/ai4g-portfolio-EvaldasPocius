@@ -1,11 +1,11 @@
 {
   "stats": {
-    "total_posts": 4463,
-    "positive_count": 2558,
+    "total_posts": 4466,
+    "positive_count": 2559,
     "neutral_count": 0,
-    "negative_count": 1905,
+    "negative_count": 1907,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-26T15:59:09+00:00",
+    "latest_post": "2026-12-26T19:46:11.305000+00:00",
     "net_sentiment": 14.6
   },
   "timeline": [
@@ -14507,9 +14507,66 @@
       "negative_count": 1,
       "avg_confidence": 0.8523333333333333,
       "net_sentiment": 33.3
+    },
+    {
+      "time_bucket": "2026-12-26 18:00",
+      "total_count": 2,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.996,
+      "net_sentiment": 0.0
+    },
+    {
+      "time_bucket": "2026-12-26 19:00",
+      "total_count": 1,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.979,
+      "net_sentiment": -100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_5c9c2a6ae9ad",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-26T19:46:11.305000+00:00",
+      "fetched_at": "2026-12-26T20:44:49.958840+00:00",
+      "text": "Storing voorbij: defecte trein Utrecht - Arnhem; Utrecht - Rhenen #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117854330637716513",
+      "primary_sentiment": "negative",
+      "primary_score": 0.979,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_0dbd0bd55651",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-26T18:49:12.897000+00:00",
+      "fetched_at": "2026-12-26T20:44:50.019397+00:00",
+      "text": "STORING: defecte trein Utrecht - Rhenen; Utrecht - Driebergen-Zeist #storing #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117854106608847526",
+      "primary_sentiment": "negative",
+      "primary_score": 0.993,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_66c9d828b300",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-26T18:21:07+00:00",
+      "fetched_at": "2026-12-26T20:44:50.193374+00:00",
+      "text": "Pablo (52) valt Suze lastig in de trein, zij brandmerkt hem met cranberrysap #AANRANDING #BreakingNews #BreakingNews #Dutch #FeaturedNews #FeaturedNews #Headlines #Hoofdpunten #JUSTITIE #LatestNews #LatestNews #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #NS #opmerkelijk #OPMERKELIJKEZAKEN #politie #RECHTBANKDORDRECHT #rotterdam #ROTTERDAMCENTRAAL #TopStories #TopStories #trein #Voorpaginanieuws",
+      "url": "https://pubeurope.com/@nl/117853996134584399",
+      "primary_sentiment": "positive",
+      "primary_score": 0.999,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
     {
       "id": "masto_8cc10fedd205",
       "source": "mastodon:mastodon.nl",
@@ -17720,46 +17777,7 @@
       "secondary_sentiment": "positive",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_c0acc6ddb3f9",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-19T15:13:11.354000+00:00",
-      "fetched_at": "2026-12-19T15:47:03.807737+00:00",
-      "text": "STORING: wisselstoring Rotterdam - Gouda #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117813620988466492",
-      "primary_sentiment": "positive",
-      "primary_score": 0.995,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_85ef315e1930",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-19T12:20:50+00:00",
-      "fetched_at": "2026-12-19T15:47:04.062496+00:00",
-      "text": "📰 Karin en Trix raakten gewond door op hol geslagen roltrap 🕜 13:17 | RTL Nieuws 🔸 #Geslagen #Trauma #Station #Gewond",
-      "url": "https://mastodon.social/@NieuwsJunkies/117812943275970695",
-      "primary_sentiment": "positive",
-      "primary_score": 0.997,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "nl"
-    },
-    {
-      "id": "masto_9c4cb66c16ba",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-19T09:16:59+00:00",
-      "fetched_at": "2026-12-19T10:36:34.137404+00:00",
-      "text": "I can't tell if the coloring book on the NS Fan Shop is AI slop or not. There's no artist information, and there are a lot of other items that seem like low effort \"put a logo\" on it crap. #trains #treinen #nederland",
-      "url": "https://mapstodon.space/@gspeed0689/117812220388594183",
-      "primary_sentiment": "negative",
-      "primary_score": 0.995,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "en"
     }
   ],
-  "updated_at": "2026-12-26T16:12:15.942002+00:00"
+  "updated_at": "2026-12-26T20:44:50.431253+00:00"
 }
