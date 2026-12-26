@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 4443,
-    "positive_count": 2541,
+    "total_posts": 4447,
+    "positive_count": 2545,
     "neutral_count": 0,
     "negative_count": 1902,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-25T22:27:12.094000+00:00",
-    "net_sentiment": 14.4
+    "latest_post": "2026-12-26T02:42:14.926000+00:00",
+    "net_sentiment": 14.5
   },
   "timeline": [
     {
@@ -14417,9 +14417,79 @@
       "negative_count": 1,
       "avg_confidence": 0.996,
       "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-26 01:00",
+      "total_count": 3,
+      "positive_count": 3,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.9773333333333333,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-26 02:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.783,
+      "net_sentiment": 100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_48158d3e2b60",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-26T02:42:14.926000+00:00",
+      "fetched_at": "2026-12-26T02:52:30.176651+00:00",
+      "text": "STORING: systeemstoring Amsterdam Bijlmer ArenA - Schiphol - Leiden Centraal #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117850304343157065",
+      "primary_sentiment": "positive",
+      "primary_score": 0.783,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_40d4308bd5e7",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-26T01:43:48+00:00",
+      "fetched_at": "2026-12-26T02:52:30.301802+00:00",
+      "text": "Service level manager Netwerken Infra en Housing Bekijk hier de vacature: #vacature #hilversum #prorail",
+      "url": "https://vacatureforum.nl/@hilversum/117850074535487483",
+      "primary_sentiment": "positive",
+      "primary_score": 0.991,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
+      "id": "masto_60f048eb5a7e",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-26T01:36:12.177000+00:00",
+      "fetched_at": "2026-12-26T02:52:30.235722+00:00",
+      "text": "STORING: systeemstoring Den Haag - Rotterdam #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117850044640341944",
+      "primary_sentiment": "positive",
+      "primary_score": 0.983,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_cdb0a07b55b8",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-26T01:20:56+00:00",
+      "fetched_at": "2026-12-26T02:52:30.362788+00:00",
+      "text": "Bovenleidingspecialist energievoorziening Bekijk hier de vacature: #vacature #hilversum #prorail",
+      "url": "https://vacatureforum.nl/@hilversum/117849984617280843",
+      "primary_sentiment": "positive",
+      "primary_score": 0.958,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
     {
       "id": "masto_800283e816f9",
       "source": "mastodon:mastodon.nl",
@@ -17617,59 +17687,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_da119c039cd2",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-18T14:29:15.030000+00:00",
-      "fetched_at": "2026-12-18T14:55:52.200174+00:00",
-      "text": "STORING: defecte trein Rotterdam - Breda #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117807785903818061",
-      "primary_sentiment": "negative",
-      "primary_score": 0.985,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_6fd6ac601776",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-18T14:09:46+00:00",
-      "fetched_at": "2026-12-18T14:55:52.666263+00:00",
-      "text": "𝗞𝗡𝗩𝗕: 𝗮𝗺𝗮𝘁𝗲𝘂𝗿𝘃𝗼𝗲𝘁𝗯𝗮𝗹 𝗴𝗮𝗮𝘁 𝗸𝗼𝗺𝗲𝗻𝗱 𝘄𝗲𝗲𝗸𝗲𝗻𝗱 𝗱𝗼𝗼𝗿 𝗻𝗮 𝘀𝘁𝗼𝗿𝗶𝗻𝗴 𝗮𝗽𝗽𝘀 De wedstrijden in het amateurvoetbal van vrijdag, zaterdag en zondag gaan door. Dat liet de KNVB vrijdagmiddag weten. Donderdag werden alle amateurwedstrijden, met uitzondering van duels in landelijke competities, afgelast wegens technische problemen met verschillende sportapps. #KNVB #amateurvoetbal #storing",
-      "url": "https://mastodon.social/@rtlnieuws/117807709336069835",
-      "primary_sentiment": "positive",
-      "primary_score": 0.794,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_c832029911db",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-18T13:18:16.313000+00:00",
-      "fetched_at": "2026-12-18T14:55:53.071593+00:00",
-      "text": "STORING: beperkingen in de materieelinzet Venlo - Düsseldorf - Hamm (Westf.) #storing #eurobahn",
-      "url": "https://mastodon.nl/@rijdendetreinen/117807506804584559",
-      "primary_sentiment": "negative",
-      "primary_score": 0.776,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_88c826bc3a06",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-18T12:58:13.012000+00:00",
-      "fetched_at": "2026-12-18T19:39:07.218876+00:00",
-      "text": "Storing voorbij: defecte trein Arnhem - Nijmegen #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117807427945046523",
-      "primary_sentiment": "negative",
-      "primary_score": 0.994,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-25T22:42:32.965817+00:00"
+  "updated_at": "2026-12-26T02:52:30.556974+00:00"
 }
