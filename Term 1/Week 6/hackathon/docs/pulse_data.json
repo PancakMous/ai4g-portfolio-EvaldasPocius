@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 4509,
-    "positive_count": 2577,
+    "total_posts": 4519,
+    "positive_count": 2581,
     "neutral_count": 0,
-    "negative_count": 1932,
+    "negative_count": 1938,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-27T19:31:12.049000+00:00",
-    "net_sentiment": 14.3
+    "latest_post": "2026-12-27T23:38:11.492000+00:00",
+    "net_sentiment": 14.2
   },
   "timeline": [
     {
@@ -14681,15 +14681,181 @@
     },
     {
       "time_bucket": "2026-12-27 19:00",
-      "total_count": 2,
-      "positive_count": 2,
+      "total_count": 4,
+      "positive_count": 3,
       "neutral_count": 0,
-      "negative_count": 0,
-      "avg_confidence": 0.896,
-      "net_sentiment": 100.0
+      "negative_count": 1,
+      "avg_confidence": 0.82025,
+      "net_sentiment": 50.0
+    },
+    {
+      "time_bucket": "2026-12-27 20:00",
+      "total_count": 2,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 2,
+      "avg_confidence": 0.9884999999999999,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-27 21:00",
+      "total_count": 4,
+      "positive_count": 3,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.9864999999999999,
+      "net_sentiment": 50.0
+    },
+    {
+      "time_bucket": "2026-12-27 22:00",
+      "total_count": 1,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.997,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-27 23:00",
+      "total_count": 1,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.929,
+      "net_sentiment": -100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_93a33d311a11",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T23:38:11.492000+00:00",
+      "fetched_at": "2026-12-27T23:39:52.534307+00:00",
+      "text": "Storing voorbij: aanrijding Eindhoven - Venlo #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117860905221433635",
+      "primary_sentiment": "negative",
+      "primary_score": 0.929,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_305169d3866e",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T22:31:11.773000+00:00",
+      "fetched_at": "2026-12-27T23:39:52.617822+00:00",
+      "text": "Storing voorbij: defecte trein Haarlem - Alkmaar #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117860641785216888",
+      "primary_sentiment": "negative",
+      "primary_score": 0.997,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_28d0a42a10be",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T21:57:12.046000+00:00",
+      "fetched_at": "2026-12-27T23:39:52.692491+00:00",
+      "text": "Storing voorbij: seinstoring Rotterdam - Gouda #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117860508109595283",
+      "primary_sentiment": "positive",
+      "primary_score": 0.969,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_daa4212d74b9",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T21:43:11.426000+00:00",
+      "fetched_at": "2026-12-27T23:39:52.744018+00:00",
+      "text": "STORING: defecte trein Haarlem - Alkmaar #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117860453018715029",
+      "primary_sentiment": "negative",
+      "primary_score": 0.99,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_f4aec2190346",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T21:30:10+00:00",
+      "fetched_at": "2026-12-27T23:39:53.336251+00:00",
+      "text": "ProRail: tot 4 januari minder treinen rond Den Haag na brand – Omroep West #brand #BreakingNews #BreakingNews #DENHAAG #Dutch #FeaturedNews #FeaturedNews #Headlines #Hoofdpunten #HOUMEOPDEHOOGTE #LatestNews #LatestNews #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #ProRail #TopStories #TopStories #Voorpaginanieuws",
+      "url": "https://pubeurope.com/@nl/117860401818261965",
+      "primary_sentiment": "positive",
+      "primary_score": 0.998,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
+      "id": "masto_3ad07a6453be",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T21:30:07.700000+00:00",
+      "fetched_at": "2026-12-27T23:39:53.037012+00:00",
+      "text": "𝗗𝗲 𝗶𝗻𝘁𝗲𝗿𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹𝗲 𝗻𝗮𝗰𝗵𝘁𝘁𝗿𝗲𝗶𝗻 𝗺𝗮𝗮𝗸𝘁 𝗲𝗲𝗻 𝘃𝗼𝗼𝗿𝘇𝗶𝗰𝗵𝘁𝗶𝗴𝗲 𝗰𝗼𝗺𝗲𝗯𝗮𝗰𝗸 De #Slaaptrein klinkt romantisch: je stapt ’s avonds in, slaapt onderweg en wordt wakker op je bestemming. De internationale #Nachttrein beleeft een revival met nieuwe initiatieven van #NS en #EuropeanSleeper. Winst maken blijft echter moeilijk. via [USER] 📷 CC0 Public Domain via #Pxhere #Nighttrain #Spoorwegen #Railways #Railroads #Travel #Trein #Treinreizen #Train #Zug #Nachtzug",
+      "url": "https://mastodon.nl/@reinoudk/117860401655932909",
+      "primary_sentiment": "positive",
+      "primary_score": 0.989,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "nl"
+    },
+    {
+      "id": "masto_0dcce8c7e54c",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T20:31:12.591000+00:00",
+      "fetched_at": "2026-12-27T23:39:53.084583+00:00",
+      "text": "Storing voorbij: defecte trein Almere - Lelystad; Lelystad - Zwolle #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117860169979566403",
+      "primary_sentiment": "negative",
+      "primary_score": 0.993,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_2a19ec46f39d",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T20:24:11.854000+00:00",
+      "fetched_at": "2026-12-27T23:39:53.133451+00:00",
+      "text": "STORING: defecte trein Almere - Lelystad; Lelystad - Zwolle #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117860142406120969",
+      "primary_sentiment": "negative",
+      "primary_score": 0.984,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_3b557089fa96",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T19:53:24.909000+00:00",
+      "fetched_at": "2026-12-27T23:39:53.186313+00:00",
+      "text": "Storing voorbij: wisselstoring Schiphol - Lelystad #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117860021364822123",
+      "primary_sentiment": "positive",
+      "primary_score": 0.866,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_8dca22db7f40",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T19:53:15.483000+00:00",
+      "fetched_at": "2026-12-27T23:39:53.234443+00:00",
+      "text": "Storing voorbij: wisselstoring Schiphol - Rotterdam #ns #nsinternational #thalys #eurostar",
+      "url": "https://mastodon.nl/@rijdendetreinen/117860020746849871",
+      "primary_sentiment": "negative",
+      "primary_score": 0.623,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_50481ea89951",
       "source": "mastodon:mastodon.nl",
@@ -17809,137 +17975,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_3d1a5513c2c3",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T10:27:14.512000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.148706+00:00",
-      "text": "Storing voorbij: defecte trein Amsterdam - Gouda #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117823821218379835",
-      "primary_sentiment": "negative",
-      "primary_score": 0.993,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_bc95bd5116a5",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T10:09:11.762000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.606061+00:00",
-      "text": "STORING: spoorproblemen in het buitenland Groningen - Leer #storing #arriva",
-      "url": "https://mastodon.nl/@rijdendetreinen/117823750259127125",
-      "primary_sentiment": "positive",
-      "primary_score": 0.993,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_ded5a2e7d194",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T10:00:15.782000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.207559+00:00",
-      "text": "STORING: defecte trein Amsterdam - Gouda #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117823715133287323",
-      "primary_sentiment": "negative",
-      "primary_score": 0.98,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_d6651ac201ba",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T09:50:14.424000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.248078+00:00",
-      "text": "Storing voorbij: defecte trein Hilversum - Amersfoort #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117823675722750931",
-      "primary_sentiment": "negative",
-      "primary_score": 0.986,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_d947b6d49420",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T09:28:11.785000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.287820+00:00",
-      "text": "STORING: defecte trein Hilversum - Amersfoort #storing #ns #nsinternational",
-      "url": "https://mastodon.nl/@rijdendetreinen/117823589042246443",
-      "primary_sentiment": "negative",
-      "primary_score": 0.989,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_510dab09d920",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T08:14:12.125000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.647957+00:00",
-      "text": "STORING: beperkingen in de materieelinzet Heerlen - Maastricht #storing #arriva",
-      "url": "https://mastodon.nl/@rijdendetreinen/117823298084655905",
-      "primary_sentiment": "negative",
-      "primary_score": 0.667,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_b4d35b946c3f",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T08:12:13.215000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.698787+00:00",
-      "text": "STORING: beperkingen in de materieelinzet Maastricht - Liège / Luik #storing #arriva #nmbs",
-      "url": "https://mastodon.nl/@rijdendetreinen/117823290291836351",
-      "primary_sentiment": "negative",
-      "primary_score": 0.822,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_10f4704bdebb",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T07:05:13.189000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.327056+00:00",
-      "text": "Storing voorbij: defecte trein Arnhem - Nijmegen #ns #arriva",
-      "url": "https://mastodon.nl/@rijdendetreinen/117823026835397062",
-      "primary_sentiment": "negative",
-      "primary_score": 0.996,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_e3fe029a7360",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T06:55:48+00:00",
-      "fetched_at": "2026-12-21T14:51:32.428151+00:00",
-      "text": "🇫🇷 Bonjour! Le 30 décembre 2006, j'étais avec un ami du côté de la gare de Delft-Zuid (🇳🇱) pour une petite séance de #trainspotting. Je posterai d'autres photos en cours de journée avec du matériel qui pour l'essentiel a disparu de la scène ferroviaire. Ce sera l'occasion de retrouver le temps d'une journée l'ambiance ferroviaire de l'époque dans ce con des Pays-Bas. Alors que nous étions en route vers un point adéquat pour la photo ferroviaire, la 1833 de NS Reizigers tirait sa rame de voitures ex-DB assurant l'IC 1951 en route de Den Haag-Centraal à Venlo. 🇬🇧 Good morning! On December 30, 2006, I was with a friend near the station of Delft-Zuid (🇳🇱) for a short #trainspotting session. I'll post throughout the day more photos from that day picturing rolling stock that are for the most disappeared from the railway scene. An occasion to remember how was the railway in that time in that part of the Netherlands. As we were heading to an ideal place for #railwayphotography, NS Reizigers Class 1833 was pulling its rake of ex-DB coaching stock operating IC 1951 from Den Haag-Centraal to Venlo. #trains #spoorwegen #cheminsDeFer #Eisenbahn #Railways #railfan #railfanning",
-      "url": "https://gayfr.social/@Eric_ours_polaire/117822989828026607",
-      "primary_sentiment": "positive",
-      "primary_score": 0.998,
-      "secondary_sentiment": "positive",
-      "secondary_score": 0.7,
-      "language": "fr"
-    },
-    {
-      "id": "masto_db2b936c7714",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-21T06:54:12.147000+00:00",
-      "fetched_at": "2026-12-21T14:51:31.369006+00:00",
-      "text": "STORING: defecte trein Arnhem - Nijmegen #storing #ns #arriva",
-      "url": "https://mastodon.nl/@rijdendetreinen/117822983513134095",
-      "primary_sentiment": "negative",
-      "primary_score": 0.996,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-27T19:34:18.135168+00:00"
+  "updated_at": "2026-12-27T23:39:53.500950+00:00"
 }
