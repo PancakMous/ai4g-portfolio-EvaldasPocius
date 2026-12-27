@@ -1,11 +1,11 @@
 {
   "stats": {
-    "total_posts": 4477,
-    "positive_count": 2561,
+    "total_posts": 4479,
+    "positive_count": 2562,
     "neutral_count": 0,
-    "negative_count": 1916,
+    "negative_count": 1917,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-27T00:18:11.789000+00:00",
+    "latest_post": "2026-12-27T06:50:13.661000+00:00",
     "net_sentiment": 14.4
   },
   "timeline": [
@@ -14561,9 +14561,44 @@
       "negative_count": 1,
       "avg_confidence": 0.907,
       "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-27 06:00",
+      "total_count": 2,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "avg_confidence": 0.989,
+      "net_sentiment": 0.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_f0c66ee9726e",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T06:50:13.661000+00:00",
+      "fetched_at": "2026-12-27T06:59:32.182391+00:00",
+      "text": "STORING: aanrijding Utrecht - Driebergen-Zeist; Utrecht - Eindhoven #storing #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117856941746166349",
+      "primary_sentiment": "positive",
+      "primary_score": 0.993,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_21cd8c952618",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-27T06:40:11.473000+00:00",
+      "fetched_at": "2026-12-27T06:59:32.258241+00:00",
+      "text": "STORING: gestrande trein Amsterdam - Utrecht #storing #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117856902281260907",
+      "primary_sentiment": "negative",
+      "primary_score": 0.985,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_4b72698c24cb",
       "source": "mastodon:mastodon.nl",
@@ -17787,33 +17822,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_41b7a2112d5e",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-20T05:15:11.617000+00:00",
-      "fetched_at": "2026-12-20T07:52:09.777519+00:00",
-      "text": "STORING: defect spoor Roosendaal - Vlissingen #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117816931884324165",
-      "primary_sentiment": "negative",
-      "primary_score": 0.992,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.85,
-      "language": "nl"
-    },
-    {
-      "id": "masto_a7acb5716ba5",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-20T00:36:13.270000+00:00",
-      "fetched_at": "2026-12-20T01:47:03.855307+00:00",
-      "text": "Storing voorbij: gestrande trein 's-Hertogenbosch - Eindhoven; 's-Hertogenbosch - Tilburg #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117815834920044134",
-      "primary_sentiment": "negative",
-      "primary_score": 0.938,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-27T00:31:53.592733+00:00"
+  "updated_at": "2026-12-27T06:59:32.430733+00:00"
 }
