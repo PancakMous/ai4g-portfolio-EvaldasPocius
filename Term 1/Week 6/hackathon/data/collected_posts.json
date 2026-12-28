@@ -1,5 +1,18 @@
 [
   {
+    "id": "masto_b376cb0157c5",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-28T03:14:39+00:00",
+    "fetched_at": "2026-12-28T05:52:05.473444+00:00",
+    "text": "Mehr als fünf Millionen Bahnreisende über Weihnachten #Deutschebahn #EvelynPalla #Fernverkehr #ICE #Intercity #MichaelPeterson #Reisendenpünktlichkeit #Weihnachten",
+    "url": "https://mastodon.social/@Bahnblogstelle/117861756395183176",
+    "primary_sentiment": "positive",
+    "primary_score": 0.992,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "de"
+  },
+  {
     "id": "masto_93a33d311a11",
     "source": "mastodon:mastodon.nl",
     "created_at": "2026-12-27T23:38:11.492000+00:00",
