@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_posts": 4597,
-    "positive_count": 2616,
+    "total_posts": 4605,
+    "positive_count": 2618,
     "neutral_count": 0,
-    "negative_count": 1981,
+    "negative_count": 1987,
     "earliest_post": "2023-01-19T09:51:55+00:00",
-    "latest_post": "2026-12-29T23:14:12.120000+00:00",
-    "net_sentiment": 13.8
+    "latest_post": "2026-12-30T05:14:24.269000+00:00",
+    "net_sentiment": 13.7
   },
   "timeline": [
     {
@@ -15005,15 +15005,146 @@
     },
     {
       "time_bucket": "2026-12-29 23:00",
-      "total_count": 1,
+      "total_count": 2,
       "positive_count": 0,
       "neutral_count": 0,
-      "negative_count": 1,
+      "negative_count": 2,
+      "avg_confidence": 0.985,
+      "net_sentiment": -100.0
+    },
+    {
+      "time_bucket": "2026-12-30 00:00",
+      "total_count": 1,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "avg_confidence": 0.998,
+      "net_sentiment": 100.0
+    },
+    {
+      "time_bucket": "2026-12-30 04:00",
+      "total_count": 3,
+      "positive_count": 1,
+      "neutral_count": 0,
+      "negative_count": 2,
+      "avg_confidence": 0.9843333333333333,
+      "net_sentiment": -33.3
+    },
+    {
+      "time_bucket": "2026-12-30 05:00",
+      "total_count": 3,
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 3,
       "avg_confidence": 0.988,
       "net_sentiment": -100.0
     }
   ],
   "posts": [
+    {
+      "id": "masto_a1bda2699845",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-30T05:14:24.269000+00:00",
+      "fetched_at": "2026-12-30T05:54:32.877442+00:00",
+      "text": "Storing voorbij: defecte trein Rotterdam - Breda #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117873551885401929",
+      "primary_sentiment": "negative",
+      "primary_score": 0.989,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_5f4d6af6de6b",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-30T05:14:12.009000+00:00",
+      "fetched_at": "2026-12-30T05:54:32.932687+00:00",
+      "text": "Storing voorbij: gestrande trein Zwolle - Groningen #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117873551081917591",
+      "primary_sentiment": "negative",
+      "primary_score": 0.99,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_89e92030152e",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-30T05:10:11.641000+00:00",
+      "fetched_at": "2026-12-30T05:54:32.988832+00:00",
+      "text": "STORING: defecte trein Rotterdam - Breda #storing #ns #nsinternational",
+      "url": "https://mastodon.nl/@rijdendetreinen/117873535329061705",
+      "primary_sentiment": "negative",
+      "primary_score": 0.985,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_44b6c2bc1d5c",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-30T04:51:11.370000+00:00",
+      "fetched_at": "2026-12-30T05:54:33.042255+00:00",
+      "text": "STORING: gestrande trein Zwolle - Groningen #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117873460600336168",
+      "primary_sentiment": "negative",
+      "primary_score": 0.99,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_8888235123ef",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-30T04:43:16.435000+00:00",
+      "fetched_at": "2026-12-30T05:54:33.095501+00:00",
+      "text": "STORING: gestrande trein Rotterdam - Dordrecht #storing #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117873429475032372",
+      "primary_sentiment": "negative",
+      "primary_score": 0.966,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
+    {
+      "id": "masto_cc02c7e50649",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-30T04:40:23+00:00",
+      "fetched_at": "2026-12-30T05:54:33.340856+00:00",
+      "text": "Tyson Fury pictured on return Christmas visit to Morecambe Tuesday, 29 December 2026 at 10:05 By Greg Lambert X [USER] Tyson Fury pictured at KFC in Morecambe… #NewsBeep #News #Boxing #103.5fm #107.5fm #beyond #beyondradio #carnforth #Lancashire #Lancaster #Local #localnews #morecambe #MorecambeBay #Music #northlancashire #Radio #southcumbria #Sports #station #UK #UnitedKingdom",
+      "url": "https://newsbeep.org/@uk/117873418135346497",
+      "primary_sentiment": "positive",
+      "primary_score": 0.997,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "en"
+    },
+    {
+      "id": "masto_38d417415719",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-30T00:41:07+00:00",
+      "fetched_at": "2026-12-30T05:54:33.514908+00:00",
+      "text": "ISS astronauts fix cooling pump on third and final spacewalk #100thUsSpacewalk #Astronauts #CoolingPump #CSA #day #EighthSpacewalk #Éire #emergency #FinalSpacewalk #hour #IE #InternationalSpaceStation #Ireland #ISS #IssAstronaut #issue #kutryk #mmnd #nasa #NASAAstronaut #Orbit #pair #PowerUpgrade #pump #Science #Space #spacewalk #Station #year",
+      "url": "https://pubeurope.com/@ie/117872477307554798",
+      "primary_sentiment": "positive",
+      "primary_score": 0.998,
+      "secondary_sentiment": "neutral",
+      "secondary_score": 0.5,
+      "language": "en"
+    },
+    {
+      "id": "masto_5c2a314a18a7",
+      "source": "mastodon:mastodon.nl",
+      "created_at": "2026-12-29T23:42:11.655000+00:00",
+      "fetched_at": "2026-12-30T05:54:33.145300+00:00",
+      "text": "Storing voorbij: gestrande trein Zwolle - Leeuwarden #ns",
+      "url": "https://mastodon.nl/@rijdendetreinen/117872245581605300",
+      "primary_sentiment": "negative",
+      "primary_score": 0.982,
+      "secondary_sentiment": "negative",
+      "secondary_score": 0.7,
+      "language": "nl"
+    },
     {
       "id": "masto_fa7e72e3a88c",
       "source": "mastodon:mastodon.nl",
@@ -18159,111 +18290,7 @@
       "secondary_sentiment": "negative",
       "secondary_score": 0.7,
       "language": "nl"
-    },
-    {
-      "id": "masto_8796636b8785",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-23T17:45:12.412000+00:00",
-      "fetched_at": "2026-12-23T20:32:51.940695+00:00",
-      "text": "STORING: stroomstoring Amsterdam - Gouda #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117836867987759696",
-      "primary_sentiment": "positive",
-      "primary_score": 0.984,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_8b0595c68d63",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-23T17:41:13.450000+00:00",
-      "fetched_at": "2026-12-23T20:32:51.981678+00:00",
-      "text": "STORING: stroomstoring Woerden #storing #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117836852327037987",
-      "primary_sentiment": "positive",
-      "primary_score": 0.994,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_ab82b6151143",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-23T15:22:11.579000+00:00",
-      "fetched_at": "2026-12-23T20:32:52.068554+00:00",
-      "text": "STORING: seinstoring Hengelo - Bielefeld #storing #nsinternational #db #eurobahn #keolis #blauwnet",
-      "url": "https://mastodon.nl/@rijdendetreinen/117836305634091106",
-      "primary_sentiment": "positive",
-      "primary_score": 0.993,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
-    },
-    {
-      "id": "masto_6f3fcecc1622",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-23T14:28:07+00:00",
-      "fetched_at": "2026-12-24T01:19:00.559802+00:00",
-      "text": "Poznań: PLK przesuwają roboty na wiadukcie na obwodnicy towarowej #Intercity #Kolej #KolejeMazowieckie #Linia394 #PKP #PKPPLK #PL #Poland #Polish #Polska #Polski #poznan #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy #ZRKDOM",
-      "url": "https://pubeurope.com/@pl/117836093018695558",
-      "primary_sentiment": "positive",
-      "primary_score": 0.992,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "pl"
-    },
-    {
-      "id": "masto_146f9e57d33b",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-23T13:33:03+00:00",
-      "fetched_at": "2026-12-23T20:32:52.309227+00:00",
-      "text": "PLK zleca projekt modernizacji węzła Wrocław. Nowe tory i perony #CentralnyPortKomunikacyjny #cpk #Intercity #Kolej #KolejeMazowieckie #LiniaY #PKP #PKPPLK #PL #Poland #Polish #Polska #Polski #PortPolska #PrzewozyRegionalne #RozkładyJazdyPKP #RynekKolejowy #wroclaw #WrocławGłówny #WrocławskiWęzełKolejowy",
-      "url": "https://pubeurope.com/@pl/117835876525599819",
-      "primary_sentiment": "positive",
-      "primary_score": 0.994,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "pl"
-    },
-    {
-      "id": "masto_314d128b8ea8",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-23T12:31:09+00:00",
-      "fetched_at": "2026-12-23T20:32:52.132595+00:00",
-      "text": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire – Dubai Eye 103.8 #1038 #1038 #Business #Dubai #Eye #FM #MissileAttacks #News #radio #Sport #station #talk #Ukraine #UkraineMissileAttacks",
-      "url": "https://pubeurope.com/@conflicts/117835633071080290",
-      "primary_sentiment": "positive",
-      "primary_score": 0.996,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "en"
-    },
-    {
-      "id": "masto_7cd18ceee5a9",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-23T11:40:07+00:00",
-      "fetched_at": "2026-12-23T14:49:59.594243+00:00",
-      "text": "IC1 between Zurich and Bern is always packed. Utzenstorf, #Bern #Schweiz #SBB #InterCity #TrainTravel",
-      "url": "https://troet.cafe/@serac/117835432434072444",
-      "primary_sentiment": "positive",
-      "primary_score": 0.999,
-      "secondary_sentiment": "neutral",
-      "secondary_score": 0.5,
-      "language": "de"
-    },
-    {
-      "id": "masto_65599658b873",
-      "source": "mastodon:mastodon.nl",
-      "created_at": "2026-12-23T11:04:11.917000+00:00",
-      "fetched_at": "2026-12-23T14:49:58.547318+00:00",
-      "text": "Storing voorbij: inzet van de politie Amersfoort - Zwolle #ns",
-      "url": "https://mastodon.nl/@rijdendetreinen/117835291159042753",
-      "primary_sentiment": "positive",
-      "primary_score": 0.886,
-      "secondary_sentiment": "negative",
-      "secondary_score": 0.7,
-      "language": "nl"
     }
   ],
-  "updated_at": "2026-12-29T23:23:26.469934+00:00"
+  "updated_at": "2026-12-30T05:54:33.709950+00:00"
 }
