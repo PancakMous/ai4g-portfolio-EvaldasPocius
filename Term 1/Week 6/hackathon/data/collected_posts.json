@@ -1,5 +1,44 @@
 [
   {
+    "id": "masto_2c21524fde01",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2027-01-01T00:28:01+00:00",
+    "fetched_at": "2027-01-01T06:22:23.001042+00:00",
+    "text": "CAF erhält Folgeauftrag über weitere Intercity-Züge für Marokko #CAF #Fahrzeugbeschaffung #Fes #Hochgeschwindigkeitsverkehr #Intercity #Kenitra #Marokko #Marrakesch #ONCF #Spanien",
+    "url": "https://mastodon.social/@Bahnblogstelle/117883750440498911",
+    "primary_sentiment": "positive",
+    "primary_score": 0.908,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "de"
+  },
+  {
+    "id": "masto_9ad66a2e9321",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-31T23:42:03+00:00",
+    "fetched_at": "2027-01-01T06:22:22.674837+00:00",
+    "text": "Gegevens van vele tienduizenden sollicitanten mogelijk in handen van hackers, losgeld geëist #BreakingNews #BreakingNews #Dutch #FeaturedNews #FeaturedNews #Headlines #Hoofdpunten #LatestNews #LatestNews #Nederland #Nederlanden #Nederlands #Netherlands #News #Nieuws #NL #NS #sollicitatie #TopStories #TopStories #Ubeeo #Voorpaginanieuws",
+    "url": "https://pubeurope.com/@nl/117883569684910352",
+    "primary_sentiment": "positive",
+    "primary_score": 0.946,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "nl"
+  },
+  {
+    "id": "masto_ce09b965baa1",
+    "source": "mastodon:mastodon.nl",
+    "created_at": "2026-12-31T20:16:02+00:00",
+    "fetched_at": "2027-01-01T06:22:22.876643+00:00",
+    "text": "Ni Chamonix, ni Courchevel : cette station de ski est la meilleure d’Europe, selon Lonely Planet #Actualités #cette #Chamonix #Courchevel #d'Europe #DE #est #FR #France #international #l'a #lonely #meilleure #News #ni #planet #selon #Ski #station #World",
+    "url": "https://pubeurope.com/@fr/117882759607168058",
+    "primary_sentiment": "positive",
+    "primary_score": 0.994,
+    "secondary_sentiment": "neutral",
+    "secondary_score": 0.5,
+    "language": "fr"
+  },
+  {
     "id": "masto_a6fcec5dc409",
     "source": "mastodon:mastodon.nl",
     "created_at": "2026-12-31T18:46:11.390000+00:00",
